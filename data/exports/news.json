@@ -1,21 +1,5 @@
 [
   {
-    "news_id": "news_86bca71975eb3aa6",
-    "player_id": null,
-    "player_name": null,
-    "team": "Alabama",
-    "headline": "No. 6/6/5 Alabama Falls to Auburn, 30-23 - Alabama Athletics",
-    "source_name": "Alabama Athletics",
-    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUpjM0gwQkZLVUwydjdMd0hBM0F2VS1waG9iNXp0Qnd6R19mc0w1Vm9JNVdUREtscnVzQnlWVjRwSVp3aHRvZThZalFTQ1VHLXd2SWxfY2dRQms4V3ZGWVJFY0k5SFl1NC1SOUFPVGFRM2dUSWxWVkJWUmdWb3EyM0RNN2dCTUFJMWxJbA?oc=5",
-    "published_at": "2026-11-29T05:39:50+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUpjM0gwQkZLVUwydjdMd0hBM0F2VS1waG9iNXp0Qnd6R19mc0w1Vm9JNVdUREtscnVzQnlWVjRwSVp3aHRvZThZalFTQ1VHLXd2SWxfY2dRQms4V3ZGWVJFY0k5SFl1NC1SOUFPVGFRM2dUSWxWVkJWUmdWb3EyM0RNN2dCTUFJMWxJbA?oc=5\" target=\"_blank\">No. 6/6/5 Alab...",
-    "tags": [
-      "general"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.822867+00:00"
-  },
-  {
     "news_id": "news_74c1ee26b6572838",
     "player_id": null,
     "player_name": null,
@@ -29,23 +13,7 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.823002+00:00"
-  },
-  {
-    "news_id": "news_d30316ee0a9a47e6",
-    "player_id": null,
-    "player_name": null,
-    "team": "Alabama",
-    "headline": "Alabama defensive star out for rest of Auburn game with injury - AL.com",
-    "source_name": "AL.com",
-    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWjN0TkNqWFMxRVFsSW1sNXkyRXRGNEdsOEZwLXRQNk80eU8tdmJ0RlZteEt6S3R3U2JOQmhubzBQZ0RzcVVWM0RCTldtdGlvSER2dXFoT1hFMDJ1ek9IX1lUeDhOVXU5YnMtY3VSX2hXV25FVDNwX0pvSEhnRGc4ei02YXhkLURzNGNCb0ZPNG92aHpqX0o0TndCNUdLYVREMFZSTUJDZGdjUW5TemF3?oc=5",
-    "published_at": "2026-11-29T01:50:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNWjN0TkNqWFMxRVFsSW1sNXkyRXRGNEdsOEZwLXRQNk80eU8tdmJ0RlZteEt6S3R3U2JOQmhubzBQZ0RzcVVWM0RCTldtdGlvSER2dXFoT1hFMDJ1ek9IX1lUeDhOVXU5YnMtY3VSX2hXV25FVDNwX0pvSEhnRGc4ei02YXhkLURzNGNCb0ZPNG92aHpqX0o0TndCNUdLYVREMFZSTUJDZGd...",
-    "tags": [
-      "injury"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.823108+00:00"
+    "last_updated": "2026-11-30T16:32:32.215821+00:00"
   },
   {
     "news_id": "news_33df6200092919b6",
@@ -61,7 +29,39 @@
       "general"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.823213+00:00"
+    "last_updated": "2026-11-30T16:32:32.215944+00:00"
+  },
+  {
+    "news_id": "news_d30316ee0a9a47e6",
+    "player_id": null,
+    "player_name": null,
+    "team": "Alabama",
+    "headline": "Alabama defensive star out for rest of Auburn game with injury - AL.com",
+    "source_name": "AL.com",
+    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWjN0TkNqWFMxRVFsSW1sNXkyRXRGNEdsOEZwLXRQNk80eU8tdmJ0RlZteEt6S3R3U2JOQmhubzBQZ0RzcVVWM0RCTldtdGlvSER2dXFoT1hFMDJ1ek9IX1lUeDhOVXU5YnMtY3VSX2hXV25FVDNwX0pvSEhnRGc4ei02YXhkLURzNGNCb0ZPNG92aHpqX0o0TndCNUdLYVREMFZSTUJDZGdjUW5TemF3?oc=5",
+    "published_at": "2026-11-29T01:50:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNWjN0TkNqWFMxRVFsSW1sNXkyRXRGNEdsOEZwLXRQNk80eU8tdmJ0RlZteEt6S3R3U2JOQmhubzBQZ0RzcVVWM0RCTldtdGlvSER2dXFoT1hFMDJ1ek9IX1lUeDhOVXU5YnMtY3VSX2hXV25FVDNwX0pvSEhnRGc4ei02YXhkLURzNGNCb0ZPNG92aHpqX0o0TndCNUdLYVREMFZSTUJDZGd...",
+    "tags": [
+      "injury"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.216016+00:00"
+  },
+  {
+    "news_id": "news_86bca71975eb3aa6",
+    "player_id": null,
+    "player_name": null,
+    "team": "Alabama",
+    "headline": "No. 6/6/5 Alabama Falls to Auburn, 30-23 - Alabama Athletics",
+    "source_name": "Alabama Athletics",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUpjM0gwQkZLVUwydjdMd0hBM0F2VS1waG9iNXp0Qnd6R19mc0w1Vm9JNVdUREtscnVzQnlWVjRwSVp3aHRvZThZalFTQ1VHLXd2SWxfY2dRQms4V3ZGWVJFY0k5SFl1NC1SOUFPVGFRM2dUSWxWVkJWUmdWb3EyM0RNN2dCTUFJMWxJbA?oc=5",
+    "published_at": "2026-11-29T05:39:50+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUpjM0gwQkZLVUwydjdMd0hBM0F2VS1waG9iNXp0Qnd6R19mc0w1Vm9JNVdUREtscnVzQnlWVjRwSVp3aHRvZThZalFTQ1VHLXd2SWxfY2dRQms4V3ZGWVJFY0k5SFl1NC1SOUFPVGFRM2dUSWxWVkJWUmdWb3EyM0RNN2dCTUFJMWxJbA?oc=5\" target=\"_blank\">No. 6/6/5 Alab...",
+    "tags": [
+      "general"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.216088+00:00"
   },
   {
     "news_id": "news_82f33ed081b8054a",
@@ -77,7 +77,7 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.823311+00:00"
+    "last_updated": "2026-11-30T16:32:32.216149+00:00"
   },
   {
     "news_id": "news_3e13a4b07c3e6dcf",
@@ -93,7 +93,7 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.823412+00:00"
+    "last_updated": "2026-11-30T16:32:32.216211+00:00"
   },
   {
     "news_id": "news_8bd918de84b89266",
@@ -109,39 +109,7 @@
       "general"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.823506+00:00"
-  },
-  {
-    "news_id": "news_ae0530c3acb83065",
-    "player_id": null,
-    "player_name": null,
-    "team": "Alabama",
-    "headline": "Auburn 30-23 Alabama (Nov 28, 2026) Game Recap - ESPN",
-    "source_name": "ESPN",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TblljQlFCbzZOSW5nVGY5dWM5Y3B0azVhWHRzOWpRSXNuc3QtNWRUaHRQY3JyUG9BcWRILXk1cGZ6X216azNxYWZIME5pYXhVVFROeGRNekw2MDBVSi1fam5XaG1xLXJaLUd0TA?oc=5",
-    "published_at": "2026-11-29T05:01:53+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1TblljQlFCbzZOSW5nVGY5dWM5Y3B0azVhWHRzOWpRSXNuc3QtNWRUaHRQY3JyUG9BcWRILXk1cGZ6X216azNxYWZIME5pYXhVVFROeGRNekw2MDBVSi1fam5XaG1xLXJaLUd0TA?oc=5\" target=\"_blank\">Auburn 30-23 Alabama (Nov 28, 2026) Game Recap</a>&nbsp;&n...",
-    "tags": [
-      "general"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.823614+00:00"
-  },
-  {
-    "news_id": "news_7106b993737a48b7",
-    "player_id": null,
-    "player_name": null,
-    "team": "Alabama",
-    "headline": "Cody Sigler cried over the Kick Six as a Tide fan, then broke Alabama's heart 13 years later in Tuscaloosa - CBS Sports",
-    "source_name": "CBS Sports",
-    "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZHFQYjBhQ0VpZDVKa21vMDRWcFY2UmtFU2xOT2VqMXBnNWd1VHkyT2ZkSWlyS1RtWmd5YVN2Qjl0djNJQ1UyTDgxYkNGSXhXUVNmVWpQR1J2V2xSUl9WMkhiVVpLekloREstOWlIMDVKcUlWWTVZNmkyZjFCT3ZWMmtZRmZzX3dwN0gyWm9EcmdyWmJfX21UMjZxcWlVYlA5LWJ0bGswN0RxUUNOd2NJRkc5NkhJa3BkQlFyWUhmUWtZempTNWp5SmNsV3BQci1kaUZLR3Nnd3ptdk92VjlXNFlUWU9QUG13?oc=5",
-    "published_at": "2026-11-29T15:17:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZHFQYjBhQ0VpZDVKa21vMDRWcFY2UmtFU2xOT2VqMXBnNWd1VHkyT2ZkSWlyS1RtWmd5YVN2Qjl0djNJQ1UyTDgxYkNGSXhXUVNmVWpQR1J2V2xSUl9WMkhiVVpLekloREstOWlIMDVKcUlWWTVZNmkyZjFCT3ZWMmtZRmZzX3dwN0gyWm9EcmdyWmJfX21UMjZxcWlVYlA5LWJ0bGswN0R...",
-    "tags": [
-      "general"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.823739+00:00"
+    "last_updated": "2026-11-30T16:32:32.216286+00:00"
   },
   {
     "news_id": "news_9a496ee653b6c805",
@@ -157,7 +125,39 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.823835+00:00"
+    "last_updated": "2026-11-30T16:32:32.216364+00:00"
+  },
+  {
+    "news_id": "news_ae0530c3acb83065",
+    "player_id": null,
+    "player_name": null,
+    "team": "Alabama",
+    "headline": "Auburn 30-23 Alabama (Nov 28, 2026) Game Recap - ESPN",
+    "source_name": "ESPN",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TblljQlFCbzZOSW5nVGY5dWM5Y3B0azVhWHRzOWpRSXNuc3QtNWRUaHRQY3JyUG9BcWRILXk1cGZ6X216azNxYWZIME5pYXhVVFROeGRNekw2MDBVSi1fam5XaG1xLXJaLUd0TA?oc=5",
+    "published_at": "2026-11-29T05:01:53+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1TblljQlFCbzZOSW5nVGY5dWM5Y3B0azVhWHRzOWpRSXNuc3QtNWRUaHRQY3JyUG9BcWRILXk1cGZ6X216azNxYWZIME5pYXhVVFROeGRNekw2MDBVSi1fam5XaG1xLXJaLUd0TA?oc=5\" target=\"_blank\">Auburn 30-23 Alabama (Nov 28, 2026) Game Recap</a>&nbsp;&n...",
+    "tags": [
+      "general"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.216420+00:00"
+  },
+  {
+    "news_id": "news_7106b993737a48b7",
+    "player_id": null,
+    "player_name": null,
+    "team": "Alabama",
+    "headline": "Cody Sigler cried over the Kick Six as a Tide fan, then broke Alabama's heart 13 years later in Tuscaloosa - CBS Sports",
+    "source_name": "CBS Sports",
+    "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZHFQYjBhQ0VpZDVKa21vMDRWcFY2UmtFU2xOT2VqMXBnNWd1VHkyT2ZkSWlyS1RtWmd5YVN2Qjl0djNJQ1UyTDgxYkNGSXhXUVNmVWpQR1J2V2xSUl9WMkhiVVpLekloREstOWlIMDVKcUlWWTVZNmkyZjFCT3ZWMmtZRmZzX3dwN0gyWm9EcmdyWmJfX21UMjZxcWlVYlA5LWJ0bGswN0RxUUNOd2NJRkc5NkhJa3BkQlFyWUhmUWtZempTNWp5SmNsV3BQci1kaUZLR3Nnd3ptdk92VjlXNFlUWU9QUG13?oc=5",
+    "published_at": "2026-11-29T15:17:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZHFQYjBhQ0VpZDVKa21vMDRWcFY2UmtFU2xOT2VqMXBnNWd1VHkyT2ZkSWlyS1RtWmd5YVN2Qjl0djNJQ1UyTDgxYkNGSXhXUVNmVWpQR1J2V2xSUl9WMkhiVVpLekloREstOWlIMDVKcUlWWTVZNmkyZjFCT3ZWMmtZRmZzX3dwN0gyWm9EcmdyWmJfX21UMjZxcWlVYlA5LWJ0bGswN0R...",
+    "tags": [
+      "general"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.216485+00:00"
   },
   {
     "news_id": "news_47e72c6203e6de82",
@@ -173,7 +173,7 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.823930+00:00"
+    "last_updated": "2026-11-30T16:32:32.216540+00:00"
   },
   {
     "news_id": "news_e722511994a724e0",
@@ -183,29 +183,13 @@
     "headline": "Georgia football injury report vs. Georgia Tech - 247Sports",
     "source_name": "247Sports",
     "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOV2lJYXdVakJZQXlaMXVOSHJmZ2NCMXVQYnRFcXhkSHZOcTJadV90UTJaSkl1VVJvYnItVUR5d2JfeVozVGZTREZ3QU9GRURRMmNJUmh2ZXNSampYckZld1MzUjF1eEtqWFY0SHpBdWJjZTRacUNxR0ZGM2VlcUpqa3pyVUhuTm5Zd3lKTzI5TjVCTUNlQmF6YUJGTVJjRDlQbFNvSjY0SlZINFo0alBacGVIMzFkWll0UEJiLVYzWFpKVHFpbGhodlFWYjNlbXd2WGlqVkI2cnQ3a21lcUpZWmZlVHp2Yk9TTVRpd3I1ODcwRU8zMFZzbndxWWtsSmE0SHlPMVBJNA?oc=5",
-    "published_at": "2026-11-28T22:51:38+00:00",
+    "published_at": "2026-11-28T18:08:00+00:00",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxOV2lJYXdVakJZQXlaMXVOSHJmZ2NCMXVQYnRFcXhkSHZOcTJadV90UTJaSkl1VVJvYnItVUR5d2JfeVozVGZTREZ3QU9GRURRMmNJUmh2ZXNSampYckZld1MzUjF1eEtqWFY0SHpBdWJjZTRacUNxR0ZGM2VlcUpqa3pyVUhuTm5Zd3lKTzI5TjVCTUNlQmF6YUJGTVJjRDlQbFNvSjY0SlZ...",
     "tags": [
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.824060+00:00"
-  },
-  {
-    "news_id": "news_1f1ce672d4e04014",
-    "player_id": null,
-    "player_name": null,
-    "team": "Georgia",
-    "headline": "No. 1 Bulldogs Earn Ninth Straight Win Over Tech - University of Georgia Athletics",
-    "source_name": "University of Georgia Athletics",
-    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2pIZXNnc0hmQkZ1Z1dnN3lKVXJTODRFWFFoSV9aaEREWExXZ3JpSVEyZGdZeTdyMkFkck1jY1MweHF5aC1KNVdkZmxHM1RocWdjU2p0dG1adl9udjVab1ZpVEhHWExwQk5pSzNyRGRMLVVoT0dlSks2SXRLWVJfeUhkcHd5aUhzWnJOYTdnSnJwM01sazVYT0U4S0g?oc=5",
-    "published_at": "2026-11-29T00:05:16+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2pIZXNnc0hmQkZ1Z1dnN3lKVXJTODRFWFFoSV9aaEREWExXZ3JpSVEyZGdZeTdyMkFkck1jY1MweHF5aC1KNVdkZmxHM1RocWdjU2p0dG1adl9udjVab1ZpVEhHWExwQk5pSzNyRGRMLVVoT0dlSks2SXRLWVJfeUhkcHd5aUhzWnJOYTdnSnJwM01sazVYT0U4S0g?oc=5\" target=\"_...",
-    "tags": [
-      "general"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.824153+00:00"
+    "last_updated": "2026-11-30T16:32:32.216594+00:00"
   },
   {
     "news_id": "news_903c95c9eaadc1e8",
@@ -221,23 +205,7 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.824257+00:00"
-  },
-  {
-    "news_id": "news_1318f546f92fe44c",
-    "player_id": null,
-    "player_name": null,
-    "team": "Georgia",
-    "headline": "Kirby Smart shares postgame update on injury to Georgia RB Nate Frazier - Saturday Down South",
-    "source_name": "Saturday Down South",
-    "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbjlkd1pYLTJ4SW43S1hxM0V3SjVLbUlGb3hMZUxWc3lVRWRjd0xVdFBfQ3hVaWFkQlk5RUtmM3hWX1lHbVpaYS0xQXVoU3B6b1QwY19aandjOEZXaUxnNVB4R0RTQXMyQXotOU4yekhYUnRCVnUyOTNHT05FTmcyOHljQjFPSXA5eXZrcWFWWmxVYmF5TnFfbWt5NkVKOWVfZmozVTRmOEotYzVtZ2l4MENwSXJxRUtlOHNBX0RUOUFfMXBsVUs4?oc=5",
-    "published_at": "2026-11-29T16:35:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQbjlkd1pYLTJ4SW43S1hxM0V3SjVLbUlGb3hMZUxWc3lVRWRjd0xVdFBfQ3hVaWFkQlk5RUtmM3hWX1lHbVpaYS0xQXVoU3B6b1QwY19aandjOEZXaUxnNVB4R0RTQXMyQXotOU4yekhYUnRCVnUyOTNHT05FTmcyOHljQjFPSXA5eXZrcWFWWmxVYmF5TnFfbWt5NkVKOWVfZmozVTRmOEo...",
-    "tags": [
-      "injury"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.824350+00:00"
+    "last_updated": "2026-11-30T16:32:32.216658+00:00"
   },
   {
     "news_id": "news_a87b167aea5a8f73",
@@ -253,23 +221,7 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.824443+00:00"
-  },
-  {
-    "news_id": "news_9915677b31ed2611",
-    "player_id": null,
-    "player_name": null,
-    "team": "Georgia",
-    "headline": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Game Recap - ESPN",
-    "source_name": "ESPN",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50dm45QW5uS2dnQldpaVNlUzJuUjI1Uk53bzBOTlRZd24zdElESXV4YnFCSXkwdmxwS25sdVFiMHM0a18wYTBSU3daam9WRlFKUmEtMU1EdmtKSWpBWGZfcU9HR1NBRnBOdjlkTQ?oc=5",
-    "published_at": "2026-11-29T00:16:46+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE50dm45QW5uS2dnQldpaVNlUzJuUjI1Uk53bzBOTlRZd24zdElESXV4YnFCSXkwdmxwS25sdVFiMHM0a18wYTBSU3daam9WRlFKUmEtMU1EdmtKSWpBWGZfcU9HR1NBRnBOdjlkTQ?oc=5\" target=\"_blank\">Georgia 63-0 Georgia Tech (Nov 28, 2026) Game Recap</a>&nb...",
-    "tags": [
-      "general"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.824527+00:00"
+    "last_updated": "2026-11-30T16:32:32.216711+00:00"
   },
   {
     "news_id": "news_568139d603627d79",
@@ -285,55 +237,103 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.824619+00:00"
+    "last_updated": "2026-11-30T16:32:32.216762+00:00"
   },
   {
-    "news_id": "news_7b9fe040d070e76d",
+    "news_id": "news_9915677b31ed2611",
     "player_id": null,
     "player_name": null,
     "team": "Georgia",
-    "headline": "Nate Frazier’s injury vs Georgia Tech took a turn for the worse - Dawn of the Dawg",
-    "source_name": "Dawn of the Dawg",
-    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTU5X1kxQ2lPTld1NlVNZjNuemRvZ1UxYWZXMkpCS0U1Q0JqOHoyYlJxc0stRUxTYXJ5a1NldlFtcmNSWjNzblBhakNTOFI5b3N4dVZNNy1OaWNtV0NuNHNqdVkyMG9qWTJsVmxSVk1WMV9SOWFLZUc3ZUpPYndhVVdOVDJCYlNPcEJDM3RWSTZtSVU?oc=5",
-    "published_at": "2026-11-29T13:15:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTU5X1kxQ2lPTld1NlVNZjNuemRvZ1UxYWZXMkpCS0U1Q0JqOHoyYlJxc0stRUxTYXJ5a1NldlFtcmNSWjNzblBhakNTOFI5b3N4dVZNNy1OaWNtV0NuNHNqdVkyMG9qWTJsVmxSVk1WMV9SOWFLZUc3ZUpPYndhVVdOVDJCYlNPcEJDM3RWSTZtSVU?oc=5\" target=\"_blank\">Nate...",
-    "tags": [
-      "injury"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.824753+00:00"
-  },
-  {
-    "news_id": "news_58a45946e61668ad",
-    "player_id": null,
-    "player_name": null,
-    "team": "Georgia",
-    "headline": "Georgia football vs. Georgia Tech: Winners and losers - UGA Wire",
-    "source_name": "UGA Wire",
-    "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWkE3TVFjeGU0Y0Eyb1ItVlBuR0RPNkpRZzNsdFdrTVl2NDk2Z0dWNjd2a3l0dzNNQXh5ZWpLc0p4blcxUndlSkd1SGg0NHM5b2h3M0tnM2dmWmpwdkZFVW9sS3p1cEtMYzlRUFI1alh1Um55bVRwbjdjdldCMFRVNXZDa29YWkZDM0l0anpRamR6N3ZTWXVpZDNwVEd0d1REYm9May15V3ZTa2p3eHo4cWMzUmdEZ1BvWVhmbDlHbkVSYW9ZenhYVkgza1dDUEFVWV8ycHFoSHNuVFNFaUo4Ng?oc=5",
-    "published_at": "2026-11-29T11:04:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWkE3TVFjeGU0Y0Eyb1ItVlBuR0RPNkpRZzNsdFdrTVl2NDk2Z0dWNjd2a3l0dzNNQXh5ZWpLc0p4blcxUndlSkd1SGg0NHM5b2h3M0tnM2dmWmpwdkZFVW9sS3p1cEtMYzlRUFI1alh1Um55bVRwbjdjdldCMFRVNXZDa29YWkZDM0l0anpRamR6N3ZTWXVpZDNwVEd0d1REYm9May15V3Z...",
+    "headline": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Game Recap - ESPN",
+    "source_name": "ESPN",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50dm45QW5uS2dnQldpaVNlUzJuUjI1Uk53bzBOTlRZd24zdElESXV4YnFCSXkwdmxwS25sdVFiMHM0a18wYTBSU3daam9WRlFKUmEtMU1EdmtKSWpBWGZfcU9HR1NBRnBOdjlkTQ?oc=5",
+    "published_at": "2026-11-29T00:16:46+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE50dm45QW5uS2dnQldpaVNlUzJuUjI1Uk53bzBOTlRZd24zdElESXV4YnFCSXkwdmxwS25sdVFiMHM0a18wYTBSU3daam9WRlFKUmEtMU1EdmtKSWpBWGZfcU9HR1NBRnBOdjlkTQ?oc=5\" target=\"_blank\">Georgia 63-0 Georgia Tech (Nov 28, 2026) Game Recap</a>&nb...",
     "tags": [
       "general"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.824856+00:00"
+    "last_updated": "2026-11-30T16:32:32.216810+00:00"
   },
   {
-    "news_id": "news_629182ab0dbb3261",
+    "news_id": "news_56b481fb594b47b7",
     "player_id": null,
     "player_name": null,
-    "team": "Ohio State",
-    "headline": "Should Ohio State Opt Out Of Its Bowl Game This Year? - Yahoo Sports",
-    "source_name": "Yahoo Sports",
-    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeVctYXpuY3JhRmF3cmdzS3NiOHVOb0FSNVRwTUUzWmZsSFc3LWFSYkEwT1pLV0xzTGxhaHZxQzFUaEhTRXAzbjY2SXhpX1pqc2laaXZTWWFPSVRyVUZXVkNzMGpPcE5FdVh6eHVkb2pBOVlJemlfQnE0SGtQOWhRMDN0U2tsc2VUMGdrUk9UYWs1UWF6?oc=5",
-    "published_at": "2026-11-29T18:00:25+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNeVctYXpuY3JhRmF3cmdzS3NiOHVOb0FSNVRwTUUzWmZsSFc3LWFSYkEwT1pLV0xzTGxhaHZxQzFUaEhTRXAzbjY2SXhpX1pqc2laaXZTWWFPSVRyVUZXVkNzMGpPcE5FdVh6eHVkb2pBOVlJemlfQnE0SGtQOWhRMDN0U2tsc2VUMGdrUk9UYWs1UWF6?oc=5\" target=\"_blank\">Shou...",
+    "team": "Georgia",
+    "headline": "Georgia Waits on Injuries to Center Drew Bobo and RB Nate Frazier Before Texas - 懂球帝",
+    "source_name": "懂球帝",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84dUtLM2NuZ2gzcGRJYWFyLTBZQUt5djhaSDdHMG5pZWx1a3p6a05GRExQRTdLNGVTeTJrc1EzUVpmekZNckFHWDZzR1BvS1k?oc=5",
+    "published_at": "2026-11-30T02:32:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE84dUtLM2NuZ2gzcGRJYWFyLTBZQUt5djhaSDdHMG5pZWx1a3p6a05GRExQRTdLNGVTeTJrc1EzUVpmekZNckFHWDZzR1BvS1k?oc=5\" target=\"_blank\">Georgia Waits on Injuries to Center Drew Bobo and RB Nate Frazier Before Texas</a>&nbsp;&nbsp;<fo...",
+    "tags": [
+      "general"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.216867+00:00"
+  },
+  {
+    "news_id": "news_263030285a77af96",
+    "player_id": null,
+    "player_name": null,
+    "team": "Georgia",
+    "headline": "Georgia Nate Frazier RB leaves Georgia Tech game with injury - UGA Wire",
+    "source_name": "UGA Wire",
+    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb21QU292dGphcU1ZbjlCOVpQNHFkdDBfQVh1aXpBOFV4NE5CR3BVREFkQTdrMEJrbHkwRHNrWHJrdm5yb1ljUnNhQXBsWHRNbGlSbDlqZlI4N2Y4N280T3UxaFpuRWQ4YW94WUxGVV9vY2dDR3poNnhtRkV2dV9RMEhIVXRpbUNDME5KZ3hld2d5TVNDOTliMFlLR3I1M3ZJblFnaC1qTmc0MlpxVy1WZkhzY29yaEh5T0duV2FLQjZwMmVGLW9fc2M1NFU?oc=5",
+    "published_at": "2026-11-29T00:56:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPb21QU292dGphcU1ZbjlCOVpQNHFkdDBfQVh1aXpBOFV4NE5CR3BVREFkQTdrMEJrbHkwRHNrWHJrdm5yb1ljUnNhQXBsWHRNbGlSbDlqZlI4N2Y4N280T3UxaFpuRWQ4YW94WUxGVV9vY2dDR3poNnhtRkV2dV9RMEhIVXRpbUNDME5KZ3hld2d5TVNDOTliMFlLR3I1M3ZJblFnaC1qTmc...",
     "tags": [
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.824966+00:00"
+    "last_updated": "2026-11-30T16:32:32.216918+00:00"
+  },
+  {
+    "news_id": "news_3723afa07a5bb5b1",
+    "player_id": null,
+    "player_name": null,
+    "team": "Georgia",
+    "headline": "New injury update will significantly impact Georgia's national championship hopes - Dawn of the Dawg",
+    "source_name": "Dawn of the Dawg",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR3J1bkxmWDVtLUNuM1JmQkExV3Y4cWZZWDQwX291TzlJZmhIY0dtaXVNT0pCM2VVSW9YQjFlWU9WS1dodFRmU1VCMkdPUmtaSWgtN2Q2MEszTktrOXFEM0J1ejFSWWlKa3NEUGdMSHNUYWhha2Y5S0pmTThXQktSTzgxdU9qYkpkTWloQk9MT2hqaHF5TFI3Njk5bXJJTklGNWx4bTRiZWFxODg?oc=5",
+    "published_at": "2026-11-30T16:15:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR3J1bkxmWDVtLUNuM1JmQkExV3Y4cWZZWDQwX291TzlJZmhIY0dtaXVNT0pCM2VVSW9YQjFlWU9WS1dodFRmU1VCMkdPUmtaSWgtN2Q2MEszTktrOXFEM0J1ejFSWWlKa3NEUGdMSHNUYWhha2Y5S0pmTThXQktSTzgxdU9qYkpkTWloQk9MT2hqaHF5TFI3Njk5bXJJTklGNWx4bTRiZWF...",
+    "tags": [
+      "injury"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.216972+00:00"
+  },
+  {
+    "news_id": "news_1318f546f92fe44c",
+    "player_id": null,
+    "player_name": null,
+    "team": "Georgia",
+    "headline": "Kirby Smart shares postgame update on injury to Georgia RB Nate Frazier - Saturday Down South",
+    "source_name": "Saturday Down South",
+    "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbjlkd1pYLTJ4SW43S1hxM0V3SjVLbUlGb3hMZUxWc3lVRWRjd0xVdFBfQ3hVaWFkQlk5RUtmM3hWX1lHbVpaYS0xQXVoU3B6b1QwY19aandjOEZXaUxnNVB4R0RTQXMyQXotOU4yekhYUnRCVnUyOTNHT05FTmcyOHljQjFPSXA5eXZrcWFWWmxVYmF5TnFfbWt5NkVKOWVfZmozVTRmOEotYzVtZ2l4MENwSXJxRUtlOHNBX0RUOUFfMXBsVUs4?oc=5",
+    "published_at": "2026-11-29T16:35:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQbjlkd1pYLTJ4SW43S1hxM0V3SjVLbUlGb3hMZUxWc3lVRWRjd0xVdFBfQ3hVaWFkQlk5RUtmM3hWX1lHbVpaYS0xQXVoU3B6b1QwY19aandjOEZXaUxnNVB4R0RTQXMyQXotOU4yekhYUnRCVnUyOTNHT05FTmcyOHljQjFPSXA5eXZrcWFWWmxVYmF5TnFfbWt5NkVKOWVfZmozVTRmOEo...",
+    "tags": [
+      "injury"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.217024+00:00"
+  },
+  {
+    "news_id": "news_13f648f3f8cad901",
+    "player_id": null,
+    "player_name": null,
+    "team": "Ohio State",
+    "headline": "Ohio State’s Tavien St. Clair Transfer Decision Revealed - Yahoo Sports",
+    "source_name": "Yahoo Sports",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWUE2d1B6RWh3TVpXTEg2ZWxIVFZLbXEwS2F3d29uOE5WUi1DdkhvREROOHl6clFHYWxSUjl4UEhacHp5anVnWHVlUjRtbTB2OGFiZXV5QU96QzQ3N1o0bG95Y2R0Tk1mRGE4QWZvekVWNmFPUXFIQ2I2d3VuM2NhcTVmQTlmRTJKMDVWSDYtTzRrbEp2MXA0?oc=5",
+    "published_at": "2026-11-29T23:48:20+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNWUE2d1B6RWh3TVpXTEg2ZWxIVFZLbXEwS2F3d29uOE5WUi1DdkhvREROOHl6clFHYWxSUjl4UEhacHp5anVnWHVlUjRtbTB2OGFiZXV5QU96QzQ3N1o0bG95Y2R0Tk1mRGE4QWZvekVWNmFPUXFIQ2I2d3VuM2NhcTVmQTlmRTJKMDVWSDYtTzRrbEp2MXA0?oc=5\" target=\"_blank\">...",
+    "tags": [
+      "transfer"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.217078+00:00"
   },
   {
     "news_id": "news_cacde413609274cd",
@@ -349,23 +349,7 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.825066+00:00"
-  },
-  {
-    "news_id": "news_8cb30e49972c0c8c",
-    "player_id": null,
-    "player_name": null,
-    "team": "Ohio State",
-    "headline": "Ohio State’s problems can wait. Beating Michigan is always worth celebrating - The Athletic - The New York Times",
-    "source_name": "The New York Times",
-    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjJMZ3VHS0NKRURTZzFSMmhGV2xUdzJSRWRaclJyNVNxeUowVV9sczNoalNNNzg3WWJhSmxHdExOVVJPQkF6M2hNTlIzZWNsS1lqWEdUVG9GWHZNelpjcUh3SE9Pdk4wR0QtYXRaWHNqZGc4cEVkT05MUGdJT1otVEpLekhiNFZhRHFCV0F0cw?oc=5",
-    "published_at": "2026-11-29T15:05:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjJMZ3VHS0NKRURTZzFSMmhGV2xUdzJSRWRaclJyNVNxeUowVV9sczNoalNNNzg3WWJhSmxHdExOVVJPQkF6M2hNTlIzZWNsS1lqWEdUVG9GWHZNelpjcUh3SE9Pdk4wR0QtYXRaWHNqZGc4cEVkT05MUGdJT1otVEpLekhiNFZhRHFCV0F0cw?oc=5\" target=\"_blank\">Ohio State...",
-    "tags": [
-      "general"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.825165+00:00"
+    "last_updated": "2026-11-30T16:32:32.217143+00:00"
   },
   {
     "news_id": "news_2793dd1e141147fa",
@@ -381,7 +365,7 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.825256+00:00"
+    "last_updated": "2026-11-30T16:32:32.217198+00:00"
   },
   {
     "news_id": "news_54ec590e43aba58b",
@@ -397,7 +381,7 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.825356+00:00"
+    "last_updated": "2026-11-30T16:32:32.217274+00:00"
   },
   {
     "news_id": "news_cebf2bbca5e3a2a5",
@@ -413,7 +397,7 @@
       "general"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.825450+00:00"
+    "last_updated": "2026-11-30T16:32:32.217335+00:00"
   },
   {
     "news_id": "news_b915ec6e28f2933e",
@@ -429,7 +413,7 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.825543+00:00"
+    "last_updated": "2026-11-30T16:32:32.217390+00:00"
   },
   {
     "news_id": "news_ad7a40205a08c68c",
@@ -445,71 +429,87 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.825634+00:00"
+    "last_updated": "2026-11-30T16:32:32.217448+00:00"
   },
   {
-    "news_id": "news_af269eaca09dc92e",
+    "news_id": "news_99dcc9b85586c88a",
     "player_id": null,
     "player_name": null,
     "team": "Ohio State",
-    "headline": "College football winners, losers: Auburn shows promise in gritty Iron Bowl win, UCLA melts down - CBS Sports",
-    "source_name": "CBS Sports",
-    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTmVydENnTDhLZUJmTnJjRWZTSndnUVZuRVdrTC1XRHUtakhnTWJoUXprcFZPMHlOUmEyREo5MFh2NHNZdmdJSC1JeEpIaDJKdDhSd1B2MWc4Ym1LakxxUG9YMVVpenFjZXpZUEtEdkZ3YUF5c2VYUXpWU1lHY1c3NFIzcEVlM0lpSXB4ZjMzTG1xZVNQNDBVaHp2bFc?oc=5",
-    "published_at": "2026-11-29T14:14:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOTmVydENnTDhLZUJmTnJjRWZTSndnUVZuRVdrTC1XRHUtakhnTWJoUXprcFZPMHlOUmEyREo5MFh2NHNZdmdJSC1JeEpIaDJKdDhSd1B2MWc4Ym1LakxxUG9YMVVpenFjZXpZUEtEdkZ3YUF5c2VYUXpWU1lHY1c3NFIzcEVlM0lpSXB4ZjMzTG1xZVNQNDBVaHp2bFc?oc=5\" target=\"_...",
+    "headline": "Toledo police cite Ohio laws that Buckeyes may or may not have been guilty of against Wolverines - CBS News",
+    "source_name": "CBS News",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSGlET3h2MGFpT09GZ3Z6N21VSzdsSDNoa0d1RTNpQmpTSDM2LTljZU0ycXNNaUl4Q0NIZExDRXZ0R2YyUmk0TENYdzF5ZGNiUFQzU05MQWVNUU5MNzM5TU9TMFIxdEFIdTBzdHp5R1RtdS1CMlF6NzRIczR1WVR3Y0x5dkZObEN4aUE?oc=5",
+    "published_at": "2026-11-30T14:59:41+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPSGlET3h2MGFpT09GZ3Z6N21VSzdsSDNoa0d1RTNpQmpTSDM2LTljZU0ycXNNaUl4Q0NIZExDRXZ0R2YyUmk0TENYdzF5ZGNiUFQzU05MQWVNUU5MNzM5TU9TMFIxdEFIdTBzdHp5R1RtdS1CMlF6NzRIczR1WVR3Y0x5dkZObEN4aUE?oc=5\" target=\"_blank\">Toledo police cit...",
     "tags": [
       "general"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.825740+00:00"
+    "last_updated": "2026-11-30T16:32:32.217502+00:00"
   },
   {
-    "news_id": "news_6ea454a02ba71282",
+    "news_id": "news_d7b6bdbc0f1360cb",
     "player_id": null,
     "player_name": null,
     "team": "Ohio State",
-    "headline": "Michigan and Ohio State fight with punches thrown, benches clear - Detroit Free Press",
-    "source_name": "Detroit Free Press",
-    "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMGh5MDRlZDF5ZWtDNkZPcnNaU3JTcHpzUlhnelYtc0p6ZVFYb0xKT1ZWY09CLXZxaE1GSkJjcHByVzBybVFkU0tzcVhFQ0QtVzNJcTdTUFBZN3BRVm1pbXVKa1BIaHdUU3FEblFBUmVYT2tmU2o5bmVLeklvM1lVdi1MNHZpWDU3TkE1WmJpdlhSUlFhYVM4YTc3NGRTZF9OUlNYQzI3ZmRzZnlwMTZZM1R2dlo1dVJqZzVuRVNraEtWRmZiRWNBZ19HSm1ydmNlVWgxRVVVU1VVN3FJaTZrbHhYTW90aWVOYlZZaG1HcDI4Zw?oc=5",
-    "published_at": "2026-11-28T19:52:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMGh5MDRlZDF5ZWtDNkZPcnNaU3JTcHpzUlhnelYtc0p6ZVFYb0xKT1ZWY09CLXZxaE1GSkJjcHByVzBybVFkU0tzcVhFQ0QtVzNJcTdTUFBZN3BRVm1pbXVKa1BIaHdUU3FEblFBUmVYT2tmU2o5bmVLeklvM1lVdi1MNHZpWDU3TkE1WmJpdlhSUlFhYVM4YTc3NGRTZF9OUlNYQzI3ZmR...",
-    "tags": [
-      "general"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.825832+00:00"
-  },
-  {
-    "news_id": "news_9cbfa0fbbb489a3c",
-    "player_id": null,
-    "player_name": null,
-    "team": "Michigan",
-    "headline": "Michigan Football edge Nate Marshall set to enter the transfer portal - Maize n Brew",
-    "source_name": "Maize n Brew",
-    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWdCNWVSTnBpWjBTWjA5NHNUY3ZkZl94TmQ3Yk4yTFcwbVpvS1FPUG9HRFY5WDV1UExVeE5QU3E1NFdkN1pmNW9nSlFPTHRDWjNlNnpjZWxEYmJzUzE0VnF1SlZzMGZrV0tPbmJqMDRQUEZCX214TUxKdnFIei1jZGlLVTRTaWRkRDdhZ2pNU0xIZF9pVklMeG14d1JEYl9uU0J4ZjZGaFlSWVd3UUFEZEgzZnc?oc=5",
-    "published_at": "2026-11-29T14:30:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWdCNWVSTnBpWjBTWjA5NHNUY3ZkZl94TmQ3Yk4yTFcwbVpvS1FPUG9HRFY5WDV1UExVeE5QU3E1NFdkN1pmNW9nSlFPTHRDWjNlNnpjZWxEYmJzUzE0VnF1SlZzMGZrV0tPbmJqMDRQUEZCX214TUxKdnFIei1jZGlLVTRTaWRkRDdhZ2pNU0xIZF9pVklMeG14d1JEYl9uU0J4ZjZGaFl...",
-    "tags": [
-      "transfer"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.825920+00:00"
-  },
-  {
-    "news_id": "news_52f5c663c8a7244d",
-    "player_id": null,
-    "player_name": null,
-    "team": "Michigan",
-    "headline": "Michigan Injury Report: 9 Players Ruled OUT for The Game vs. Ohio State - Yahoo Sports",
-    "source_name": "Yahoo Sports",
-    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSFEydkI0aXpCUGxfdVJTZ1VrNzZLSlVIRUZFYWxoYlUzSkJzUXhUbFdQV2U2X2UzZWg1Y1Rwd3Y0SWs3ME9OU3BjN2Z3UU9QdVRqRWJvRnV4b2MtTUpuTEFfQ2lLWTZTQ2NDWTMxeEhfSkVUSnlBU1BPOW9zS1BqS2NYeVV2enZ3MGFTYUZjdFl6N2VpU2JfY1p1R25LV2c?oc=5",
-    "published_at": "2026-11-28T15:09:36+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQSFEydkI0aXpCUGxfdVJTZ1VrNzZLSlVIRUZFYWxoYlUzSkJzUXhUbFdQV2U2X2UzZWg1Y1Rwd3Y0SWs3ME9OU3BjN2Z3UU9QdVRqRWJvRnV4b2MtTUpuTEFfQ2lLWTZTQ2NDWTMxeEhfSkVUSnlBU1BPOW9zS1BqS2NYeVV2enZ3MGFTYUZjdFl6N2VpU2JfY1p1R25LV2c?oc=5\" targe...",
+    "headline": "Ohio State gains sense of redemption with 45-0 shutout of rival Michigan - 247Sports",
+    "source_name": "247Sports",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdDYzVW40Vno5eV9GM2pxV0RscUhHaldod19zc0hybnVUTkctQlBFYkt0LTFQd3huaUJKeE0wbXJCVHlhLW4tZVJtUzlRU3JRaWZsRlJyUlFXM2ZIeU9SSmdUbWZaTk1UTW9uUXlWakU5eDIwQUM0Nm9qTmVKbWlxZDFJN19oQkJhQXM0MU1BUDE1ZktYR0ZkZU94cWt2S19hTjhYYXlFM3NuQzdKaTNjV29ydENEcDFhMEZYVXZ4bXRndkhlTmM5VzJiUGUwcjE5Q0dwNQ?oc=5",
+    "published_at": "2026-11-28T21:30:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdDYzVW40Vno5eV9GM2pxV0RscUhHaldod19zc0hybnVUTkctQlBFYkt0LTFQd3huaUJKeE0wbXJCVHlhLW4tZVJtUzlRU3JRaWZsRlJyUlFXM2ZIeU9SSmdUbWZaTk1UTW9uUXlWakU5eDIwQUM0Nm9qTmVKbWlxZDFJN19oQkJhQXM0MU1BUDE1ZktYR0ZkZU94cWt2S19hTjhYYXlFM3N...",
     "tags": [
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.826006+00:00"
+    "last_updated": "2026-11-30T16:32:32.217555+00:00"
+  },
+  {
+    "news_id": "news_0b46a346cc8e94da",
+    "player_id": null,
+    "player_name": null,
+    "team": "Ohio State",
+    "headline": "Jeremiah Smith breaks Ohio State, Big Ten records with 3 TDs - ESPN",
+    "source_name": "ESPN",
+    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOazdCd2RvdWVrUW9aQ1hFdW5PLXRkZWM4aVN2WG1MczFZZk1kQVY5dTN2eUw3YmhMckVSUjhCZ01UYmRPTHpjMjdkUm5hcUZVMkdva0lLVHZWX0pya091UEhmblNtRjFHOWdEVHNRQXJEQVlidFZNRlFsQkg5N3lOY0ItN0NFTmFhem1qdDYwTklMd1ZwM3BVR3VQRnVfTTRHOXE4OHd4RndfRDlKRHZB?oc=5",
+    "published_at": "2026-11-28T18:18:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOazdCd2RvdWVrUW9aQ1hFdW5PLXRkZWM4aVN2WG1MczFZZk1kQVY5dTN2eUw3YmhMckVSUjhCZ01UYmRPTHpjMjdkUm5hcUZVMkdva0lLVHZWX0pya091UEhmblNtRjFHOWdEVHNRQXJEQVlidFZNRlFsQkg5N3lOY0ItN0NFTmFhem1qdDYwTklMd1ZwM3BVR3VQRnVfTTRHOXE4OHd4Rnd...",
+    "tags": [
+      "performance"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.217607+00:00"
+  },
+  {
+    "news_id": "news_65c4a4de46cd62f1",
+    "player_id": null,
+    "player_name": null,
+    "team": "Michigan",
+    "headline": "Michigan Football in Danger of Losing Its Highest-Ranked 2027 Recruit - Yahoo Sports",
+    "source_name": "Yahoo Sports",
+    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRkFxRW54TEZwN3VabEhfYzVkZG9ZMzM5Mk5kMTEtN01QN0tvcTFLSFdtMTFXQXRPSTljUGdKN29KOUxKcW1sWlFacUl3WWNLU3lTbjdFa00wLW5ZMUk2OTlNVld3WVRrUTFBaXBLX0o1cEQ1SjBLVTZBLWc3QlFUMUVYTGRZa05CQUZ3Ym1JNzJEQ1lORUpSa1lOR1ROYWg3TDg5ZWFaRGU?oc=5",
+    "published_at": "2026-11-30T14:25:18+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRkFxRW54TEZwN3VabEhfYzVkZG9ZMzM5Mk5kMTEtN01QN0tvcTFLSFdtMTFXQXRPSTljUGdKN29KOUxKcW1sWlFacUl3WWNLU3lTbjdFa00wLW5ZMUk2OTlNVld3WVRrUTFBaXBLX0o1cEQ1SjBLVTZBLWc3QlFUMUVYTGRZa05CQUZ3Ym1JNzJEQ1lORUpSa1lOR1ROYWg3TDg5ZWFaRGU...",
+    "tags": [
+      "general"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.217658+00:00"
+  },
+  {
+    "news_id": "news_a3c4623d42b406a6",
+    "player_id": null,
+    "player_name": null,
+    "team": "Michigan",
+    "headline": "Joel Klatt says Michigan football has hit rock bottom, cites deeper issues - Wolverines Wire",
+    "source_name": "Wolverines Wire",
+    "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbVRfNFllZ1kwbVpnZmNwbzhtNHA5Ym94bGFWcFY2NGxtQ0NkV3R2SnNmWWdQdnh6YmZINVhrRlBuZ1ktUE9LMHVNbm5NNmxMRVhFRnRWSTMxSEFybld4Z1BqamladnZhNi1MOHBBRkl0QWV5WENwN1R0SDZuLVQzeW1lbUVkZmd1el9yRDdWVnhTemxkTVlTN2xQN24wMS00bGltRDRwOFZpSERJbVVvUFhwcXphczdWaTJUX0ZPc01NSHdwQVkwRVVoSzhOQ3pEcEpsVWwwMXh6X2lqSlJxZHhjSEFScUN2WkNNNjBxNU5yTXBhb3BibVUzcDlTR2s?oc=5",
+    "published_at": "2026-11-30T15:23:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbVRfNFllZ1kwbVpnZmNwbzhtNHA5Ym94bGFWcFY2NGxtQ0NkV3R2SnNmWWdQdnh6YmZINVhrRlBuZ1ktUE9LMHVNbm5NNmxMRVhFRnRWSTMxSEFybld4Z1BqamladnZhNi1MOHBBRkl0QWV5WENwN1R0SDZuLVQzeW1lbUVkZmd1el9yRDdWVnhTemxkTVlTN2xQN24wMS00bGltRDRwOFZ...",
+    "tags": [
+      "general"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.217715+00:00"
   },
   {
     "news_id": "news_2793dd1e141147fa",
@@ -525,39 +525,87 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.826092+00:00"
+    "last_updated": "2026-11-30T16:32:32.217766+00:00"
   },
   {
-    "news_id": "news_cacde413609274cd",
+    "news_id": "news_4f183cc67a688d40",
     "player_id": null,
     "player_name": null,
     "team": "Michigan",
-    "headline": "Michigan football vs. Ohio State: Full game-day injury reports - Wolverines Wire",
-    "source_name": "Wolverines Wire",
-    "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZXU0emVSS3kzNXdJdFlMTGNxb0JSV29iRDJNNEpnbmRoZ0QwTHNiRXp1c01yWGkzdjhDWkZROTRKTncwNjFsRi1keG95QXcyU1hJaTM0WnhkUUhzamFHRHJJdWNjd1gwX3oxald3ek5RVVo0eW52VkpRejZXbW9Rd3FNUWdzQjJIUkQ1bkFSYWQxdFhZeVVzaFN1QkJQZnlkN0RvNGs1U2V4ZnpHZnkzWGw2UXdVY0dnM2hGM2gwRDc3VVVkSzBmQ01QTThpRFl5X0JXbUNYbW9CQWVaV3JYd1VYU1ZTY05XWGFIRTEwNmN0WFdyb2c?oc=5",
-    "published_at": "2026-11-28T15:09:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZXU0emVSS3kzNXdJdFlMTGNxb0JSV29iRDJNNEpnbmRoZ0QwTHNiRXp1c01yWGkzdjhDWkZROTRKTncwNjFsRi1keG95QXcyU1hJaTM0WnhkUUhzamFHRHJJdWNjd1gwX3oxald3ek5RVVo0eW52VkpRejZXbW9Rd3FNUWdzQjJIUkQ1bkFSYWQxdFhZeVVzaFN1QkJQZnlkN0RvNGs1U2V...",
-    "tags": [
-      "injury"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.826183+00:00"
-  },
-  {
-    "news_id": "news_33146e06bc6ee5e6",
-    "player_id": null,
-    "player_name": null,
-    "team": "Michigan",
-    "headline": "Will Michigan accept a bowl invite? Kyle Whittingham wants to - MLive.com",
-    "source_name": "MLive.com",
-    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXVYRDVtTXFBSU14MVBSeWN5bzhvVTk5Qi1kSUs3dFE3RlFpbmxwbkNUU0phVGI1SkhSN2NpS0tkSDJ1ZFBFTnBnUUp2M3JSSGd0N1Btd05kZUVKV2FRbFY5YnZra2xKdmY0bElHa0xLUndvSS01SjhqaU5PRVFFX3RManhVbEhQRUhfbHNoRWhkanRrVWJfVDJKbFE1U0dVRjlwR2pkeDQ5MG40WTlNaFZ6QVNFd9IBygFBVV95cUxNYTlDdWotNVZhNzg0TFJ6aC1SR3IwNUUybXE5R254b0NyTzVxaTZYQ01WbllyVW5UNHJsRkpLRExvNnNvY1M0bExBaS1VbXRNbHQzTFJwU3JDYzFJOVI1WjJYdGFORWxON2w4dTA3SFN4V2d5TXFNdk9FRFNIUzM0ejh5MEVwM3FodG1TQzJrZDRWS3JaaGozaFdTaXR6Wm43eDEyWEZsR3IxdjZhNEFOYm5ZTGRxWEJReU9FemhvNzJpUm9saDBJdllB?oc=5",
-    "published_at": "2026-11-29T23:15:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXVYRDVtTXFBSU14MVBSeWN5bzhvVTk5Qi1kSUs3dFE3RlFpbmxwbkNUU0phVGI1SkhSN2NpS0tkSDJ1ZFBFTnBnUUp2M3JSSGd0N1Btd05kZUVKV2FRbFY5YnZra2xKdmY0bElHa0xLUndvSS01SjhqaU5PRVFFX3RManhVbEhQRUhfbHNoRWhkanRrVWJfVDJKbFE1U0dVRjlwR2pkeDQ...",
+    "headline": "Football's Mayson Hitchens Earns MAC Defensive Player of the Week Honor - Central Michigan University Athletics",
+    "source_name": "Central Michigan University Athletics",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeTJIaVFyVEF6RWtsSmZydG12YkhqdVIxMC0yc1poZGRQMGI5b1IycDJ1VW9aVHdla3VLLWdVcWplX1ZoMFZzNzRZb0xqUmJVOEdBM3F5VXpVdFBvNXZNRUZ0ZVc4eTI5U3M3TU55Z0JGdl94Y19MQlNvYzhVWGdVdjEzdGpSNHJXYXNVS2V3bGZPSzFxQ01xZ2k5RVI0ZDdhSmh4ZlZrLTZfWDhSeWxoMw?oc=5",
+    "published_at": "2026-11-30T15:56:35+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNeTJIaVFyVEF6RWtsSmZydG12YkhqdVIxMC0yc1poZGRQMGI5b1IycDJ1VW9aVHdla3VLLWdVcWplX1ZoMFZzNzRZb0xqUmJVOEdBM3F5VXpVdFBvNXZNRUZ0ZVc4eTI5U3M3TU55Z0JGdl94Y19MQlNvYzhVWGdVdjEzdGpSNHJXYXNVS2V3bGZPSzFxQ01xZ2k5RVI0ZDdhSmh4ZlZrLTZ...",
     "tags": [
       "general"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.826280+00:00"
+    "last_updated": "2026-11-30T16:32:32.217821+00:00"
+  },
+  {
+    "news_id": "news_d68245a081dd5640",
+    "player_id": null,
+    "player_name": null,
+    "team": "Michigan",
+    "headline": "Heisman Trophy odds: Jeremiah Smith huge favorite to win award after OSU rolls Michigan - The New York Times",
+    "source_name": "The New York Times",
+    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYjhTVWRWeDdlY3JveHBMeG1QODFmSFZ4VEw3alVQYklvWDlpTENMbkFualFSR0FwRkxqZ3d3UGwtNVgzVU1yaGxMMWZaM0doeUJjU3ZrQTh4TldXV2hkQ00wVGFKSmtGLVZCRGpHR3FFQkw2VVlaeUhocFN6WWpvNUxHR1Z2ZnYyX0JXS281aTRJWG0wMndRTWNKaWpnZVEtUjNhUWNB?oc=5",
+    "published_at": "2026-11-30T14:47:46+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQYjhTVWRWeDdlY3JveHBMeG1QODFmSFZ4VEw3alVQYklvWDlpTENMbkFualFSR0FwRkxqZ3d3UGwtNVgzVU1yaGxMMWZaM0doeUJjU3ZrQTh4TldXV2hkQ00wVGFKSmtGLVZCRGpHR3FFQkw2VVlaeUhocFN6WWpvNUxHR1Z2ZnYyX0JXS281aTRJWG0wMndRTWNKaWpnZVEtUjNhUWNB?oc...",
+    "tags": [
+      "performance"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.217873+00:00"
+  },
+  {
+    "news_id": "news_01c55a8b41a92fb6",
+    "player_id": null,
+    "player_name": null,
+    "team": "Michigan",
+    "headline": "Biggest questions facing Michigan State football this offseason - Detroit Free Press",
+    "source_name": "Detroit Free Press",
+    "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa1YyUWhRWHpRTXBJSm1ZZ0NrZTdwaVdrOFlnM09ZQXV2N21ERU1PeUNvblp3TzNGTDFkbXBTVUgwM3I4QkFiQmJMbjRBYmE3bkNVdGlJNDdtOThfMktTVU5EWDF5ZGRRVUNleDFmRDZhQlJPY1UxZWZDTG1YaWRDQkxreFdkTF9pb2lnS3F0WHcxb2JmZTFJdWZYaElzdTlsLWRrdUYza3lKVnE3STJTRmd6MWxlRHJqdFNyai1nVHA1MlFyUHNqSGxlVHBFRUJpeE80SzF3bFV6MWtsSUo4WXZIQXc?oc=5",
+    "published_at": "2026-11-30T10:10:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa1YyUWhRWHpRTXBJSm1ZZ0NrZTdwaVdrOFlnM09ZQXV2N21ERU1PeUNvblp3TzNGTDFkbXBTVUgwM3I4QkFiQmJMbjRBYmE3bkNVdGlJNDdtOThfMktTVU5EWDF5ZGRRVUNleDFmRDZhQlJPY1UxZWZDTG1YaWRDQkxreFdkTF9pb2lnS3F0WHcxb2JmZTFJdWZYaElzdTlsLWRrdUYza3l...",
+    "tags": [
+      "general"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.217926+00:00"
+  },
+  {
+    "news_id": "news_3e6c28153d8309a9",
+    "player_id": null,
+    "player_name": null,
+    "team": "Michigan",
+    "headline": "Michigan Wolverines news: Kyle Whittingham hasn't been fired yet, wishing for Kalen DeBoer, transfer departure - GBMWolverine",
+    "source_name": "GBMWolverine",
+    "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeklicW5FVXJFWTgyNWtOWVNkUjJodGRnb1d3RHlWLUh5UVlENUo2clkycjJkY1FiSTQ2N0FwWlBfamY1MGU1S00xX1pLRi1VclFHUm93SjY1cU5VbWhzTWExX0hLUkFKV0hzYnNray1sQnZ1TnNmS0l6ZU9oQ3dtR1F4VkhYczVMcGMzSEJ4N28zTWJPeVNyZXB3Vl9vUWk4NUlnMzVGSUM3RXdIdkxlbWR5cTV0ZGhvUnFNb2txLUUxOTNHUlcw?oc=5",
+    "published_at": "2026-11-30T14:04:58+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOeklicW5FVXJFWTgyNWtOWVNkUjJodGRnb1d3RHlWLUh5UVlENUo2clkycjJkY1FiSTQ2N0FwWlBfamY1MGU1S00xX1pLRi1VclFHUm93SjY1cU5VbWhzTWExX0hLUkFKV0hzYnNray1sQnZ1TnNmS0l6ZU9oQ3dtR1F4VkhYczVMcGMzSEJ4N28zTWJPeVNyZXB3Vl9vUWk4NUlnMzVGSUM...",
+    "tags": [
+      "transfer"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.217978+00:00"
+  },
+  {
+    "news_id": "news_9cbfa0fbbb489a3c",
+    "player_id": null,
+    "player_name": null,
+    "team": "Michigan",
+    "headline": "Michigan Football edge Nate Marshall set to enter the transfer portal - Maize n Brew",
+    "source_name": "Maize n Brew",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWdCNWVSTnBpWjBTWjA5NHNUY3ZkZl94TmQ3Yk4yTFcwbVpvS1FPUG9HRFY5WDV1UExVeE5QU3E1NFdkN1pmNW9nSlFPTHRDWjNlNnpjZWxEYmJzUzE0VnF1SlZzMGZrV0tPbmJqMDRQUEZCX214TUxKdnFIei1jZGlLVTRTaWRkRDdhZ2pNU0xIZF9pVklMeG14d1JEYl9uU0J4ZjZGaFlSWVd3UUFEZEgzZnc?oc=5",
+    "published_at": "2026-11-29T14:30:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWdCNWVSTnBpWjBTWjA5NHNUY3ZkZl94TmQ3Yk4yTFcwbVpvS1FPUG9HRFY5WDV1UExVeE5QU3E1NFdkN1pmNW9nSlFPTHRDWjNlNnpjZWxEYmJzUzE0VnF1SlZzMGZrV0tPbmJqMDRQUEZCX214TUxKdnFIei1jZGlLVTRTaWRkRDdhZ2pNU0xIZF9pVklMeG14d1JEYl9uU0J4ZjZGaFl...",
+    "tags": [
+      "transfer"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.218028+00:00"
   },
   {
     "news_id": "news_cebf2bbca5e3a2a5",
@@ -573,71 +621,23 @@
       "general"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.826373+00:00"
+    "last_updated": "2026-11-30T16:32:32.218081+00:00"
   },
   {
-    "news_id": "news_4ba50d7f1f678409",
+    "news_id": "news_52f5c663c8a7244d",
     "player_id": null,
     "player_name": null,
     "team": "Michigan",
-    "headline": "Five Strange Stats from Ohio State's Historic 45-0 Victory over Michigan - Eleven Warriors",
-    "source_name": "Eleven Warriors",
-    "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUzVmMWNDZjhsd2dXUXpscTZqamhJRUY5MDk5TnJ4STE2THNXRnhrNi1DU1d6OG9SVUNyWFJmV3lRU0drcUJYNmFwM3d6bnVtaFJ5TnZpbHRNVk93N1FuREZVS0NQS2tHSXBQWWNOemkxV0ZvTVpLWnJ1TUpETkRod3l4WFp1a1ZDVjAxZW5rM2xhTThkQWdXdjJpWDVrTUdWNjJ0aVloWXEzcGxIYUkxRFRvc2RRNy1ETG1WNW56b1lpUEFVMk1wVGotY1VKbUdWZEp3?oc=5",
-    "published_at": "2026-11-29T12:00:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUzVmMWNDZjhsd2dXUXpscTZqamhJRUY5MDk5TnJ4STE2THNXRnhrNi1DU1d6OG9SVUNyWFJmV3lRU0drcUJYNmFwM3d6bnVtaFJ5TnZpbHRNVk93N1FuREZVS0NQS2tHSXBQWWNOemkxV0ZvTVpLWnJ1TUpETkRod3l4WFp1a1ZDVjAxZW5rM2xhTThkQWdXdjJpWDVrTUdWNjJ0aVloWXE...",
-    "tags": [
-      "general"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.826468+00:00"
-  },
-  {
-    "news_id": "news_a8e7a2b7bc358a40",
-    "player_id": null,
-    "player_name": null,
-    "team": "Michigan",
-    "headline": "Michigan Releases Concerning Injury Report Ahead of Ohio State Showdown - Yahoo Sports",
+    "headline": "Michigan Injury Report: 9 Players Ruled OUT for The Game vs. Ohio State - Yahoo Sports",
     "source_name": "Yahoo Sports",
-    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDE5S0R2aGlrWl8xZWdGUHBJZUtPQkUyQ3hnMjcxVHZNV0ZacGt4RUk2WW44VWcxUXpEX3JmM0hGcW9IWm9kLVc0OG9OazhyNEt4WGxxX0hQTnZfMDBJYmx6cFkzTm5TZ3FYVzAxejFtdmxscHVDbHV3cGpKaVFkOXN3ZVVBS3pkX2gwUktkQjJuYTAzZnB4VUtEbzZSc0swMEFQQnowTFRLblpn?oc=5",
-    "published_at": "2026-11-27T16:08:14+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDE5S0R2aGlrWl8xZWdGUHBJZUtPQkUyQ3hnMjcxVHZNV0ZacGt4RUk2WW44VWcxUXpEX3JmM0hGcW9IWm9kLVc0OG9OazhyNEt4WGxxX0hQTnZfMDBJYmx6cFkzTm5TZ3FYVzAxejFtdmxscHVDbHV3cGpKaVFkOXN3ZVVBS3pkX2gwUktkQjJuYTAzZnB4VUtEbzZSc0swMEFQQnowTFR...",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSFEydkI0aXpCUGxfdVJTZ1VrNzZLSlVIRUZFYWxoYlUzSkJzUXhUbFdQV2U2X2UzZWg1Y1Rwd3Y0SWs3ME9OU3BjN2Z3UU9QdVRqRWJvRnV4b2MtTUpuTEFfQ2lLWTZTQ2NDWTMxeEhfSkVUSnlBU1BPOW9zS1BqS2NYeVV2enZ3MGFTYUZjdFl6N2VpU2JfY1p1R25LV2c?oc=5",
+    "published_at": "2026-11-28T15:09:36+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQSFEydkI0aXpCUGxfdVJTZ1VrNzZLSlVIRUZFYWxoYlUzSkJzUXhUbFdQV2U2X2UzZWg1Y1Rwd3Y0SWs3ME9OU3BjN2Z3UU9QdVRqRWJvRnV4b2MtTUpuTEFfQ2lLWTZTQ2NDWTMxeEhfSkVUSnlBU1BPOW9zS1BqS2NYeVV2enZ3MGFTYUZjdFl6N2VpU2JfY1p1R25LV2c?oc=5\" targe...",
     "tags": [
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.826554+00:00"
-  },
-  {
-    "news_id": "news_c078d0f1aa7df528",
-    "player_id": null,
-    "player_name": null,
-    "team": "Michigan",
-    "headline": "Bryce Underwood, Rod Moore Headline Michigan Football's Initial Injury Report vs. Ohio State - Sports Illustrated",
-    "source_name": "Sports Illustrated",
-    "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQVVNa25UcVNPNG1oWU9nb3Z6MXBLcDVjX002REIwN3M0M1h4ZlNDUVc5eU9wX1J3MzczVE8xaFI5TXlvQXgzN01UWVhzd2szTTdSTVg5aHpwMnZTYnhZVmNZSWVmdnh6UGpETVNKMzQxamNDSjJmQVp6Mk5TY01jTk44VlZNaUNJeG9iNTB3ZkU2SkJQRi1YWDdWOE5Fd0ozRkV4UEFva3N4RXBNSDlCazJiWHNlUmdLcm5sM3d3ak51U0RkV0hYbjI2M21HQQ?oc=5",
-    "published_at": "2026-11-26T01:05:08+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNQVVNa25UcVNPNG1oWU9nb3Z6MXBLcDVjX002REIwN3M0M1h4ZlNDUVc5eU9wX1J3MzczVE8xaFI5TXlvQXgzN01UWVhzd2szTTdSTVg5aHpwMnZTYnhZVmNZSWVmdnh6UGpETVNKMzQxamNDSjJmQVp6Mk5TY01jTk44VlZNaUNJeG9iNTB3ZkU2SkJQRi1YWDdWOE5Fd0ozRkV4UEFva3N...",
-    "tags": [
-      "injury"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.826644+00:00"
-  },
-  {
-    "news_id": "news_4d49a5743c24e79a",
-    "player_id": null,
-    "player_name": null,
-    "team": "Michigan",
-    "headline": "Michigan football edge rusher Nate Marshall set to enter transfer portal - Wolverines Wire",
-    "source_name": "Wolverines Wire",
-    "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOa1c1cWwzbWtVTGt4UlZiMnZ1NVhJdml0U3pfZG1TMDkwamZaX0hCVkMzMGl5WnNSQldPSmloekxOLXlELUNyQ0ZxTUY3ZksxdG8wQ0dRX254UjQ4T0hiQjZxMnd2Q1ZLWnFjMHp1T2xSamlPSVpPT3J4NFlZa3Qzdm90LXRYMUU3VEdUVFZScU8wbUJNQkhwa1VtOHFoWERnZk0tZDBvY0R0S1JmaklmNDhNZUZUWjFtZmlFNHdVMnVNYmZZdk5teGZ2VjZKS1Q4RXdkcVY3NldZV0R6czdmN3dMaThET3FiYVFkeVdzTU5ZRW5uNlE?oc=5",
-    "published_at": "2026-11-29T15:36:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOa1c1cWwzbWtVTGt4UlZiMnZ1NVhJdml0U3pfZG1TMDkwamZaX0hCVkMzMGl5WnNSQldPSmloekxOLXlELUNyQ0ZxTUY3ZksxdG8wQ0dRX254UjQ4T0hiQjZxMnd2Q1ZLWnFjMHp1T2xSamlPSVpPT3J4NFlZa3Qzdm90LXRYMUU3VEdUVFZScU8wbUJNQkhwa1VtOHFoWERnZk0tZDBvY0R...",
-    "tags": [
-      "transfer"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.826753+00:00"
+    "last_updated": "2026-11-30T16:32:32.218128+00:00"
   },
   {
     "news_id": "news_19076125e0bc0c97",
@@ -653,7 +653,23 @@
       "general"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.826855+00:00"
+    "last_updated": "2026-11-30T16:32:32.218194+00:00"
+  },
+  {
+    "news_id": "news_72c316c601d08fc6",
+    "player_id": null,
+    "player_name": null,
+    "team": "Texas",
+    "headline": "Weiss QB Jaxon Schad is the Central Texas high school football player of the week - Yahoo Sports",
+    "source_name": "Yahoo Sports",
+    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTNQTjc2V0pNdXVZYm9Td3hwQmJ6ZlNmb1VvQjlCbXZVeDd3dzFPZEdSSWl3TnFWd3J6bkZhYzg2YzgzZmFnU0w2Q2FUQXV6ekVleTJOa2lsMW0wTnZzNkFVb2ZPYUt4b3E4N09PdUV4Nm5fUlVDUWpSUkJUN3d4SUg5bmtjQklVaExTeFJDbS05ZERRMWRlWktDQjg?oc=5",
+    "published_at": "2026-11-30T12:00:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTNQTjc2V0pNdXVZYm9Td3hwQmJ6ZlNmb1VvQjlCbXZVeDd3dzFPZEdSSWl3TnFWd3J6bkZhYzg2YzgzZmFnU0w2Q2FUQXV6ekVleTJOa2lsMW0wTnZzNkFVb2ZPYUt4b3E4N09PdUV4Nm5fUlVDUWpSUkJUN3d4SUg5bmtjQklVaExTeFJDbS05ZERRMWRlWktDQjg?oc=5\" target=\"_...",
+    "tags": [
+      "general"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.218269+00:00"
   },
   {
     "news_id": "news_7bf507a5c660f87f",
@@ -669,39 +685,7 @@
       "injury"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.826943+00:00"
-  },
-  {
-    "news_id": "news_78ab1ea95eacd3db",
-    "player_id": null,
-    "player_name": null,
-    "team": "Texas",
-    "headline": "'Give Him His Flowers' Texas Football Player of the Week (13): The Raptor - On3",
-    "source_name": "On3",
-    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaVFjQUFHNUc4LV9TQjB4YnhsVFBpSXNJY0ptZVgxRlRnUkR5cEIwSDNNcE5RX2lnV2dieVRIT3hiR1VXd240Nm44ZDZGMHhJU2FadVFUUXNzWmVueFhsWXdWMVJtNUdNLVk4R2hCQWo0UGdhcnJXZUgtZHZ4cGhNNEhqSHVtdHlydHNveEVheDlWdzlwenNjajFFUlBGOEFLTE5Ma0FsX1lBaVlJNHBqVUVMSHU0RzdWbDUwTzBzRjVqdFcxblFSbA?oc=5",
-    "published_at": "2026-11-29T15:36:12+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaVFjQUFHNUc4LV9TQjB4YnhsVFBpSXNJY0ptZVgxRlRnUkR5cEIwSDNNcE5RX2lnV2dieVRIT3hiR1VXd240Nm44ZDZGMHhJU2FadVFUUXNzWmVueFhsWXdWMVJtNUdNLVk4R2hCQWo0UGdhcnJXZUgtZHZ4cGhNNEhqSHVtdHlydHNveEVheDlWdzlwenNjajFFUlBGOEFLTE5Ma0FsX1l...",
-    "tags": [
-      "general"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.827037+00:00"
-  },
-  {
-    "news_id": "news_a3077b351033bef7",
-    "player_id": null,
-    "player_name": null,
-    "team": "Texas",
-    "headline": "Texas's Week 13 final injury report before the Longhorns take on the 12th Man - Hook'em Headlines",
-    "source_name": "Hook'em Headlines",
-    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHJwa19OQ3dpM05fckxtVFdMV0VPLV9uZ2lDNlZDdl9GTUtJN1ZJZkhUTU9nWlR4Y1BjaHIyZXQ1WXVTLS1DVFZtTWpzOTZfeTY2UWxhYUxESVRfbnhVM0xMXzd6RER5bkdpNF9DXzJQWDBTNkJDV3RBTUtNM0pQRmU5dFlRR0RlbGxXT2Eyc196RFgzSlRBYWFFb002MHlGTzQzVHBGUGFEUU9sQTVUZw?oc=5",
-    "published_at": "2026-11-27T18:00:02+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHJwa19OQ3dpM05fckxtVFdMV0VPLV9uZ2lDNlZDdl9GTUtJN1ZJZkhUTU9nWlR4Y1BjaHIyZXQ1WXVTLS1DVFZtTWpzOTZfeTY2UWxhYUxESVRfbnhVM0xMXzd6RER5bkdpNF9DXzJQWDBTNkJDV3RBTUtNM0pQRmU5dFlRR0RlbGxXT2Eyc196RFgzSlRBYWFFb002MHlGTzQzVHBGUGF...",
-    "tags": [
-      "injury"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.827134+00:00"
+    "last_updated": "2026-11-30T16:32:32.218337+00:00"
   },
   {
     "news_id": "news_3641c2d855b67af2",
@@ -717,87 +701,103 @@
       "general"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.827225+00:00"
+    "last_updated": "2026-11-30T16:32:32.218394+00:00"
   },
   {
-    "news_id": "news_126c1375fbb7a932",
+    "news_id": "news_78ab1ea95eacd3db",
     "player_id": null,
     "player_name": null,
     "team": "Texas",
-    "headline": "North Texas rides emergency QB James Tyre to win, lands in American title game - ESPN",
-    "source_name": "ESPN",
-    "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb01DeXNjcXlXZzg1bFVzYm1NTmNYMXR3dWZoUGprSXRZdmJXMkxUZE1faWRnMS1RVFlxc0JYUVNOOG9tbDAwM29hNzlLMTRvcmRia3E0YkZXYjlNZ1Z1ZTk5aEI0SGpOZ1NEcEFudzhKaFNJMXEwSEk4S3NsU1Z5TE91d29ublVrMlVSekl1ejV3TVNpT1dLWm81M0gwV0sxZTR5Q0VSRktCckkxMTQtLWNVR084X0piWVY3akVB?oc=5",
-    "published_at": "2026-11-29T02:39:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPb01DeXNjcXlXZzg1bFVzYm1NTmNYMXR3dWZoUGprSXRZdmJXMkxUZE1faWRnMS1RVFlxc0JYUVNOOG9tbDAwM29hNzlLMTRvcmRia3E0YkZXYjlNZ1Z1ZTk5aEI0SGpOZ1NEcEFudzhKaFNJMXEwSEk4S3NsU1Z5TE91d29ublVrMlVSekl1ejV3TVNpT1dLWm81M0gwV0sxZTR5Q0VSRkt...",
+    "headline": "'Give Him His Flowers' Texas Football Player of the Week (13): The Raptor - On3",
+    "source_name": "On3",
+    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaVFjQUFHNUc4LV9TQjB4YnhsVFBpSXNJY0ptZVgxRlRnUkR5cEIwSDNNcE5RX2lnV2dieVRIT3hiR1VXd240Nm44ZDZGMHhJU2FadVFUUXNzWmVueFhsWXdWMVJtNUdNLVk4R2hCQWo0UGdhcnJXZUgtZHZ4cGhNNEhqSHVtdHlydHNveEVheDlWdzlwenNjajFFUlBGOEFLTE5Ma0FsX1lBaVlJNHBqVUVMSHU0RzdWbDUwTzBzRjVqdFcxblFSbA?oc=5",
+    "published_at": "2026-11-28T08:00:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaVFjQUFHNUc4LV9TQjB4YnhsVFBpSXNJY0ptZVgxRlRnUkR5cEIwSDNNcE5RX2lnV2dieVRIT3hiR1VXd240Nm44ZDZGMHhJU2FadVFUUXNzWmVueFhsWXdWMVJtNUdNLVk4R2hCQWo0UGdhcnJXZUgtZHZ4cGhNNEhqSHVtdHlydHNveEVheDlWdzlwenNjajFFUlBGOEFLTE5Ma0FsX1l...",
     "tags": [
       "general"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.827313+00:00"
+    "last_updated": "2026-11-30T16:32:32.218447+00:00"
   },
   {
-    "news_id": "news_7c0354a16a8388cc",
+    "news_id": "news_7bedc8a13fd52a18",
     "player_id": null,
     "player_name": null,
     "team": "Texas",
-    "headline": "Texas QB Arch Manning Decision To Impact Longhorns Transfer Plans - Yahoo Sports",
-    "source_name": "Yahoo Sports",
-    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRGFFVmZhT19lVzN5MTA1YWFsUkhVNEhNbFE3Zld1SThHU1pKNmY3ZzFpcjNGekFyLVdLSy1lSmNrVnlkUEVsRHhhSUpMV0RoVGpzVjlRV1JsVlVuZUhHYXNMSGJ1OE1jQWIxTkRfNHFUMERLYldqNkhMYVhGUXhRRWw4WVNPVWZERGN3eVE5SnFIRTFkY3hoSXFsdmI?oc=5",
-    "published_at": "2026-11-25T18:17:40+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNRGFFVmZhT19lVzN5MTA1YWFsUkhVNEhNbFE3Zld1SThHU1pKNmY3ZzFpcjNGekFyLVdLSy1lSmNrVnlkUEVsRHhhSUpMV0RoVGpzVjlRV1JsVlVuZUhHYXNMSGJ1OE1jQWIxTkRfNHFUMERLYldqNkhMYVhGUXhRRWw4WVNPVWZERGN3eVE5SnFIRTFkY3hoSXFsdmI?oc=5\" target=\"_...",
+    "headline": "Texas Longhorns 2026 College Football Transfer Portal Latest Activity - 247Sports",
+    "source_name": "247Sports",
+    "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50R1ZxczR2aG43ZHg4S0ZDN2dXNW5zV0lLYmJiQ1N2SVVQOHVtcGtYWGR3NnVxRFpIVmUyQjFZcWhTTnBLeE5FZWpKT1BOYTg3U29SVzdZTHVtTzBpZGthcThXT05CbmpWWFdWSEhUdS1fT2JxYWRacGJ1QkE?oc=5",
+    "published_at": "2026-04-17T07:00:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE50R1ZxczR2aG43ZHg4S0ZDN2dXNW5zV0lLYmJiQ1N2SVVQOHVtcGtYWGR3NnVxRFpIVmUyQjFZcWhTTnBLeE5FZWpKT1BOYTg3U29SVzdZTHVtTzBpZGthcThXT05CbmpWWFdWSEhUdS1fT2JxYWRacGJ1QkE?oc=5\" target=\"_blank\">Texas Longhorns 2026 College Football...",
     "tags": [
       "transfer"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.827408+00:00"
+    "last_updated": "2026-11-30T16:32:32.218494+00:00"
   },
   {
-    "news_id": "news_ddc43b75fcec84f3",
+    "news_id": "news_fca3514b7c5fb449",
     "player_id": null,
     "player_name": null,
     "team": "Texas",
-    "headline": "Three players listed as questionable on the first Texas injury report - Burnt Orange Nation",
-    "source_name": "Burnt Orange Nation",
-    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEVlSVdGdXpJQ1ZGeGdPQnlsZjQwbkdJcEUzMUVPSDQtamJmMFJmZXVNSmdGeXZNVW5CTG9VaGZBdl9iQ2FDV2J2dzlHMm1fZlZHZEk1QW1iN1RpbTl5MmoyZkd0Y1A0dlU5cDd3R0NrNkgwbVFjOVBlYU9ydXJsUWFhZFFYSnh1aUkxS2xYWno2ZXlHQlhKemw1Wl9JQVkxS2w1RnctSEcwVjhIMVE?oc=5",
-    "published_at": "2026-11-25T03:35:00+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEVlSVdGdXpJQ1ZGeGdPQnlsZjQwbkdJcEUzMUVPSDQtamJmMFJmZXVNSmdGeXZNVW5CTG9VaGZBdl9iQ2FDV2J2dzlHMm1fZlZHZEk1QW1iN1RpbTl5MmoyZkd0Y1A0dlU5cDd3R0NrNkgwbVFjOVBlYU9ydXJsUWFhZFFYSnh1aUkxS2xYWno2ZXlHQlhKemw1Wl9JQVkxS2w1RnctSEc...",
-    "tags": [
-      "injury"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.827494+00:00"
-  },
-  {
-    "news_id": "news_67c841c460ead620",
-    "player_id": null,
-    "player_name": null,
-    "team": "Texas",
-    "headline": "Texas football’s Steve Ssrkisian gives season-ending injury update on breakout defender - Yahoo Sports",
-    "source_name": "Yahoo Sports",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV24yeUdmSDdhSWxEd3BCXzNqNGJHQ2QtWkhhbFk4RWx5YmJsbDAxaUZyUGQ2cnF6eWN3Q2hRaEtDeFN4VThwYVZHRGNWZTliV3NtYU94cDh6dFk2bi01M200M3pqNnZFb0EwR0JUQURGbWdERVZTazJfbWMtMjE1MkdNal9wajVpZk4zdTV3?oc=5",
-    "published_at": "2026-11-23T23:59:04+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQV24yeUdmSDdhSWxEd3BCXzNqNGJHQ2QtWkhhbFk4RWx5YmJsbDAxaUZyUGQ2cnF6eWN3Q2hRaEtDeFN4VThwYVZHRGNWZTliV3NtYU94cDh6dFk2bi01M200M3pqNnZFb0EwR0JUQURGbWdERVZTazJfbWMtMjE1MkdNal9wajVpZk4zdTV3?oc=5\" target=\"_blank\">Texas footba...",
-    "tags": [
-      "injury",
-      "performance"
-    ],
-    "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.827588+00:00"
-  },
-  {
-    "news_id": "news_034f64a5244af794",
-    "player_id": null,
-    "player_name": null,
-    "team": "Texas",
-    "headline": "Texas Longhorns Land No. 1 Player Beckham Black in Massive Recruiting Win - Sports Illustrated",
-    "source_name": "Sports Illustrated",
-    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd2RvcFNzWWktYUFwbWU4MEpLaDk0V01JcDFHMUc5TUhMX2FkMC16bklVeGlPX3Y0NUtYdW9yMkM0R0cyalBRYXdqWEY3Z2xTSTRqZjZFcXRTQkx2OVBFUHZxS3E5akdvOTdkclAxdXR2a25CRXA0VThmSUliTW54LVdKdkctaHFuY3ZsaDMxWDRycWNuUG5BUjZxQi1ielY1NzNKZVRGX2VBWHhDeHpOTFZPZlVFU0E?oc=5",
-    "published_at": "2026-11-29T02:27:04+00:00",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNd2RvcFNzWWktYUFwbWU4MEpLaDk0V01JcDFHMUc5TUhMX2FkMC16bklVeGlPX3Y0NUtYdW9yMkM0R0cyalBRYXdqWEY3Z2xTSTRqZjZFcXRTQkx2OVBFUHZxS3E5akdvOTdkclAxdXR2a25CRXA0VThmSUliTW54LVdKdkctaHFuY3ZsaDMxWDRycWNuUG5BUjZxQi1ielY1NzNKZVRGX2V...",
+    "headline": "OL Cole Hutson rejoins Texas after getting fifth year - ESPN",
+    "source_name": "ESPN",
+    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUlo2Uy1XWnE5NjZ1djlKUTg2akUxeU5CRUUxR1ZXZkxoS01qYy1fQWxQZXlDdUxaTW4teV9meE1ReVlDTFZYN3RyOWhIeVZnY0tIdGx4cWRhUF9SRHpBQU1MVXcwOWZNellUWnpmdzA5YVNjZ01xYkZrYVRVSXlxaE04U3dvUmRJTXFLTjh0X294R1FUaW9ESkI0Mml3b2h6N1pMelJjYk8?oc=5",
+    "published_at": "2026-08-07T07:00:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUlo2Uy1XWnE5NjZ1djlKUTg2akUxeU5CRUUxR1ZXZkxoS01qYy1fQWxQZXlDdUxaTW4teV9meE1ReVlDTFZYN3RyOWhIeVZnY0tIdGx4cWRhUF9SRHpBQU1MVXcwOWZNellUWnpmdzA5YVNjZ01xYkZrYVRVSXlxaE04U3dvUmRJTXFLTjh0X294R1FUaW9ESkI0Mml3b2h6N1pMelJjYk8...",
     "tags": [
       "general"
     ],
     "confidence_score": 0.0,
-    "last_updated": "2026-11-30T01:48:25.827717+00:00"
+    "last_updated": "2026-11-30T16:32:32.218544+00:00"
+  },
+  {
+    "news_id": "news_5fd2bce2e26039c3",
+    "player_id": null,
+    "player_name": null,
+    "team": "Texas",
+    "headline": "Colin Simmons injury update: Edge game-time decision; other Texas football players cleared - Austin American-Statesman",
+    "source_name": "Austin American-Statesman",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaU0xR1JMNFp3X01oNy1KaFFyZVNBT2dHaDMtQUFIQ3Vfa0lYSEhWdGFOT1ozSkxhbmVLWWU3OEpOTHJHVTkzeEU0c1hWcFBwZFlBOU10ajU2V2F0SGlxUFBHV1ZnT1pRYWNWZ2kwYnF4SXNONVZiV0N5bjE2M05mMnFaRFVubU85Y2lNSEFURnA5d3dTQVhleVgyZHJJODBlVWM2SFNObS0yVVJ0cTZYNw?oc=5",
+    "published_at": "2026-11-07T08:00:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOaU0xR1JMNFp3X01oNy1KaFFyZVNBT2dHaDMtQUFIQ3Vfa0lYSEhWdGFOT1ozSkxhbmVLWWU3OEpOTHJHVTkzeEU0c1hWcFBwZFlBOU10ajU2V2F0SGlxUFBHV1ZnT1pRYWNWZ2kwYnF4SXNONVZiV0N5bjE2M05mMnFaRFVubU85Y2lNSEFURnA5d3dTQVhleVgyZHJJODBlVWM2SFNObS0...",
+    "tags": [
+      "injury"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.218597+00:00"
+  },
+  {
+    "news_id": "news_ed103456755a9078",
+    "player_id": null,
+    "player_name": null,
+    "team": "Texas",
+    "headline": "Texas Tech QB Transfer Decision Looms - Yahoo Sports",
+    "source_name": "Yahoo Sports",
+    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd3JxUDFNYzlobGdXUjN5TG92eDFWR1ZLRjIwUTVnTVp3eXNhWTQ1Z29QdGxfZ2JuWWFYWXRwcUt2SzNyWDFnRlRWc254WUFlX01UTFFzSUtrek5BREFQWHlHcEtmR1RpbGd5UGtRVDFVZnlaTWVpdmQtU2lmVUQ0QUdHeWx4c183MGxTd1dKeFhBcXBPeExUejNMc0NHdw?oc=5",
+    "published_at": "2026-11-27T16:13:35+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNd3JxUDFNYzlobGdXUjN5TG92eDFWR1ZLRjIwUTVnTVp3eXNhWTQ1Z29QdGxfZ2JuWWFYWXRwcUt2SzNyWDFnRlRWc254WUFlX01UTFFzSUtrek5BREFQWHlHcEtmR1RpbGd5UGtRVDFVZnlaTWVpdmQtU2lmVUQ0QUdHeWx4c183MGxTd1dKeFhBcXBPeExUejNMc0NHdw?oc=5\" target...",
+    "tags": [
+      "transfer"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.218645+00:00"
+  },
+  {
+    "news_id": "news_791d25acd07c799b",
+    "player_id": null,
+    "player_name": null,
+    "team": "Texas",
+    "headline": "Texas Longhorns Remove Multiple Key Starters From First Injury Report vs. LSU - Sports Illustrated",
+    "source_name": "Sports Illustrated",
+    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV0RPTUktZ1lvSERBbUpicUhCbFZ2MFpKajFjSWlibm0zOS1OTVRGT05iSDIwSmU2dkdWa2FDcWpwS1F1am0zY1ZFYm5GZ01EQjZJRXpkRUxXQWxLSmdXY1RHQUhhTXNUdGpSYWRReHhEQkEtWkxCMXhoNnVqaVphMHJSWXpkUnRPeUdNT0VFOTB5M1l1Y2lJS1pSUnlHeTZRMHdhSlFsazJvbHk0UmhJeDR2X1RaSUlrblE?oc=5",
+    "published_at": "2026-11-12T08:00:00+00:00",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNV0RPTUktZ1lvSERBbUpicUhCbFZ2MFpKajFjSWlibm0zOS1OTVRGT05iSDIwSmU2dkdWa2FDcWpwS1F1am0zY1ZFYm5GZ01EQjZJRXpkRUxXQWxLSmdXY1RHQUhhTXNUdGpSYWRReHhEQkEtWkxCMXhoNnVqaVphMHJSWXpkUnRPeUdNT0VFOTB5M1l1Y2lJS1pSUnlHeTZRMHdhSlFsazJ...",
+    "tags": [
+      "injury",
+      "depth_chart"
+    ],
+    "confidence_score": 0.0,
+    "last_updated": "2026-11-30T16:32:32.218699+00:00"
   }
 ]
