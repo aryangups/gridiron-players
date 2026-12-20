@@ -1,5 +1,44 @@
 [
   {
+    "injury_id": "injury_963aff1d320712e1",
+    "player_id": null,
+    "player_name": "Unknown",
+    "team": "Alabama",
+    "injury_status": "unknown",
+    "body_part": null,
+    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQajY4RG01b0xQTUk3WjBKc0dQZ0lIZGtjUENONGlxa2VzZGpjY0lSLTM2N08tSmM0SjdMQ2g0TzZMT3J4dk96b241QkZjVmRjMzBqUXBWSXFJOVhBUmRHSTdQWXgyeDc5b3pSZmMyVWhJVmJWX0VlcURPMW9OMmIzdDRZcnVvamM3d01WYlRmM2RrSGlNSEt0clZTX2g4SUVSVld5Mg?oc=5...",
+    "source_name": "Sports Illustrated",
+    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQajY4RG01b0xQTUk3WjBKc0dQZ0lIZGtjUENONGlxa2VzZGpjY0lSLTM2N08tSmM0SjdMQ2g0TzZMT3J4dk96b241QkZjVmRjMzBqUXBWSXFJOVhBUmRHSTdQWXgyeDc5b3pSZmMyVWhJVmJWX0VlcURPMW9OMmIzdDRZcnVvamM3d01WYlRmM2RrSGlNSEt0clZTX2g4SUVSVld5Mg?oc=5",
+    "reported_at": "2026-12-18T17:48:41+00:00",
+    "last_updated": "2026-12-20T23:03:29.899905+00:00"
+  },
+  {
+    "injury_id": "injury_02d7dfa8b32ada13",
+    "player_id": null,
+    "player_name": "Unknown",
+    "team": "Alabama",
+    "injury_status": "unknown",
+    "body_part": null,
+    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPUEZGUEFyUzVDUW1ZV1BfWXhQR0tESEZmYmFDVjMzeDBobGM0WE02MFJnM09oR3AyMkxJUW1oOGRQRzVPS1NJX1JubHNGUDhXSGdRaTJOXzN5bHRFaHhXWlhiQkIzMUh0VVRxQWl6cjM0TngwNzdwYzNzN0RaTHFHaFgtcUJWS3NTZDZKQUZQamNFdk5NekpSdzhMbV84QnkwRVdHZXRLZjY...",
+    "source_name": "Saturday Down South",
+    "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUEZGUEFyUzVDUW1ZV1BfWXhQR0tESEZmYmFDVjMzeDBobGM0WE02MFJnM09oR3AyMkxJUW1oOGRQRzVPS1NJX1JubHNGUDhXSGdRaTJOXzN5bHRFaHhXWlhiQkIzMUh0VVRxQWl6cjM0TngwNzdwYzNzN0RaTHFHaFgtcUJWS3NTZDZKQUZQamNFdk5NekpSdzhMbV84QnkwRVdHZXRLZjY2bHExS2JRVzJEa3lrLUsyYmFxbFBUS3NFeUhKSEk4Z2d3?oc=5",
+    "reported_at": "2026-12-20T18:18:00+00:00",
+    "last_updated": "2026-12-20T23:03:29.899933+00:00"
+  },
+  {
+    "injury_id": "injury_f36c3cb73f4354e8",
+    "player_id": null,
+    "player_name": "Unknown",
+    "team": "Alabama",
+    "injury_status": "unknown",
+    "body_part": null,
+    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQRXpxQTJyT3FVVktVMDNIeE5pUTNGY3NUV0l4RVZwWUszWEkzNWp2WU9NNlJuTGNBanZBOFZ2Y3pIQkdUcXAtUXp6SnF1cDM2cjVnRHBKcFhUM0JWOFpZMV9IczI3bDBLMURTTFhjRi1PV2pxLWVjZG8yWTJYX1Z5aDhBSVdKOVpndDNkSkl4TzE?oc=5\" target=\"_blank\">South Ala...",
+    "source_name": "Yahoo Sports",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRXpxQTJyT3FVVktVMDNIeE5pUTNGY3NUV0l4RVZwWUszWEkzNWp2WU9NNlJuTGNBanZBOFZ2Y3pIQkdUcXAtUXp6SnF1cDM2cjVnRHBKcFhUM0JWOFpZMV9IczI3bDBLMURTTFhjRi1PV2pxLWVjZG8yWTJYX1Z5aDhBSVdKOVpndDNkSkl4TzE?oc=5",
+    "reported_at": "2026-12-20T19:33:40+00:00",
+    "last_updated": "2026-12-20T23:03:29.899952+00:00"
+  },
+  {
     "injury_id": "injury_d8511a167e70825a",
     "player_id": null,
     "player_name": "Unknown",
@@ -10,7 +49,7 @@
     "source_name": "On3",
     "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU1FiNVJwNVJLNnN6YjQ3V2VMVGtlVWFHNkc5S0FyNHo2Y1JWU09HRHcyMldFcFdwbkV0TkVIZUFIaTE0NURMbkpIcE1UcUdlbkNkeUNkMnpvZ2d2Q2VGaFhrUVlqYXpRTU1ZRk9tWmdjRmtkb1Z2YXhpR19idXB6dzVaNW1vWkxqMDBRbmxCbVRsNzVNWjVFclkyeEtya3AtTUxJeEROQU1kNmpzcXVMN2tB?oc=5",
     "reported_at": "2026-12-19T15:30:26+00:00",
-    "last_updated": "2026-12-20T19:02:17.593317+00:00"
+    "last_updated": "2026-12-20T23:03:29.899969+00:00"
   },
   {
     "injury_id": "injury_65ca9c7ef865f140",
@@ -23,20 +62,7 @@
     "source_name": "Yahoo Sports",
     "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEZ6aDUwUVY4NkJyMWhYdjFURnpKcDRGQUItd2RVandjUzZZOXJ2VXJSZ0xoSkppd1BpZjZEbEhXUndCU2FEN05JY05Dbk5oaDhMYk96NHJvcWREeldSMmJ3aU1Nd1ZMajZWdlQ3cUwwN0VXTG9PVk1uR0ZTZ1dKTGtvakdfLXhsWVZzTm80VldWVms1RVl6Mlp1VFlJcF9Bc2pjZU1GVQ?oc=5",
     "reported_at": "2026-12-18T15:30:00+00:00",
-    "last_updated": "2026-12-20T19:02:17.593345+00:00"
-  },
-  {
-    "injury_id": "injury_963aff1d320712e1",
-    "player_id": null,
-    "player_name": "Unknown",
-    "team": "Alabama",
-    "injury_status": "unknown",
-    "body_part": null,
-    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQajY4RG01b0xQTUk3WjBKc0dQZ0lIZGtjUENONGlxa2VzZGpjY0lSLTM2N08tSmM0SjdMQ2g0TzZMT3J4dk96b241QkZjVmRjMzBqUXBWSXFJOVhBUmRHSTdQWXgyeDc5b3pSZmMyVWhJVmJWX0VlcURPMW9OMmIzdDRZcnVvamM3d01WYlRmM2RrSGlNSEt0clZTX2g4SUVSVld5Mg?oc=5...",
-    "source_name": "Sports Illustrated",
-    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQajY4RG01b0xQTUk3WjBKc0dQZ0lIZGtjUENONGlxa2VzZGpjY0lSLTM2N08tSmM0SjdMQ2g0TzZMT3J4dk96b241QkZjVmRjMzBqUXBWSXFJOVhBUmRHSTdQWXgyeDc5b3pSZmMyVWhJVmJWX0VlcURPMW9OMmIzdDRZcnVvamM3d01WYlRmM2RrSGlNSEt0clZTX2g4SUVSVld5Mg?oc=5",
-    "reported_at": "2026-12-18T17:48:41+00:00",
-    "last_updated": "2026-12-20T19:02:17.593366+00:00"
+    "last_updated": "2026-12-20T23:03:29.899988+00:00"
   },
   {
     "injury_id": "injury_8c13d39ea3b13097",
@@ -49,33 +75,33 @@
     "source_name": "Sports Illustrated",
     "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVW9NUFBJc1R6SXljeTNUZ2tmTkJIRm00VmNSYk1zbWF0cXF5RUdMekp0R3RjYzRwUWJleFN2Z290eDF4RVEyX0RNNEZrc0RvN21YaFNkVUQwWE9OTVJUaUlHb1R4d1d5TGVnT1VGRXVPLWVzR0c0WmhpazROdWpxUUQyaU8xUlFfeVZMUVdWbVduWUl0NVNoNW9Jb0xMSXBHYl91R3BnSGFHU2xKOVRNX2RWaVZWejYwZFFqRk1SeWNaSVN0TTNfLU1LSklwVVJ3M0JsUWhfRTk?oc=5",
     "reported_at": "2026-12-18T19:07:26+00:00",
-    "last_updated": "2026-12-20T19:02:17.593383+00:00"
+    "last_updated": "2026-12-20T23:03:29.900005+00:00"
   },
   {
-    "injury_id": "injury_f3b8ad6e731e8fae",
+    "injury_id": "injury_b102fe147a59f975",
     "player_id": null,
     "player_name": "Unknown",
     "team": "Georgia",
     "injury_status": "unknown",
     "body_part": null,
-    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxNQ3pya2hnRzUwNHcweEljN3NOcm1uUlVYRWRuTWh4TmdjREFZeXMzcHotOXN6VjVvYU1HQXRMQ0tqdVc1RkttQXpuLTlOeWZReWJLNnNXU2IwODJCTGlHcWhrOWtIUVdfYk12ZnEtd0lPR3FadEhyR1JHcGNJT3l5V3NUNkc2VS1NTlJpbDNJX3c4TG9POXRhaHBqdU1fVnJ6Ums1QmFBNEN...",
+    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxOV2lJYXdVakJZQXlaMXVOSHJmZ2NCMXVQYnRFcXhkSHZOcTJadV90UTJaSkl1VVJvYnItVUR5d2JfeVozVGZTREZ3QU9GRURRMmNJUmh2ZXNSampYckZld1MzUjF1eEtqWFY0SHpBdWJjZTRacUNxR0ZGM2VlcUpqa3pyVUhuTm5Zd3lKTzI5TjVCTUNlQmF6YUJGTVJjRDlQbFNvSjY0SlZ...",
     "source_name": "247Sports",
-    "source_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNQ3pya2hnRzUwNHcweEljN3NOcm1uUlVYRWRuTWh4TmdjREFZeXMzcHotOXN6VjVvYU1HQXRMQ0tqdVc1RkttQXpuLTlOeWZReWJLNnNXU2IwODJCTGlHcWhrOWtIUVdfYk12ZnEtd0lPR3FadEhyR1JHcGNJT3l5V3NUNkc2VS1NTlJpbDNJX3c4TG9POXRhaHBqdU1fVnJ6Ums1QmFBNENsYkRKQ0hnWjJ4djBHVDZqS1NQSnR4M09uQ0l4TFRHdDJBUDBDS2VPX2VpMjF3Mlp5LWZuRkxGX2xnLVlXUUgyd0FFZnhLZlV5bzZOdmxGZ0E1S1o2VVJQR3p4ckFYZ2FhMVp6SjBiQUZpX2pXV191?oc=5",
-    "reported_at": "2026-12-11T08:00:00+00:00",
-    "last_updated": "2026-12-20T19:02:17.593398+00:00"
+    "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOV2lJYXdVakJZQXlaMXVOSHJmZ2NCMXVQYnRFcXhkSHZOcTJadV90UTJaSkl1VVJvYnItVUR5d2JfeVozVGZTREZ3QU9GRURRMmNJUmh2ZXNSampYckZld1MzUjF1eEtqWFY0SHpBdWJjZTRacUNxR0ZGM2VlcUpqa3pyVUhuTm5Zd3lKTzI5TjVCTUNlQmF6YUJGTVJjRDlQbFNvSjY0SlZINFo0alBacGVIMzFkWll0UEJiLVYzWFpKVHFpbGhodlFWYjNlbXd2WGlqVkI2cnQ3a21lcUpZWmZlVHp2Yk9TTVRpd3I1ODcwRU8zMFZzbndxWWtsSmE0SHlPMVBJNA?oc=5",
+    "reported_at": "2026-11-28T08:00:00+00:00",
+    "last_updated": "2026-12-20T23:03:29.900021+00:00"
   },
   {
-    "injury_id": "injury_c490a316aa030113",
+    "injury_id": "injury_35e97fa747c56a03",
     "player_id": null,
     "player_name": "Unknown",
     "team": "Ohio State",
     "injury_status": "unknown",
     "body_part": null,
-    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOOUVyR1JycWxlOFh0VzlLaEcyaHFsaHdsTTdBcWZyMmxaOF9admxYSkhvQU9obW5kbTF6N1RtZ295Mzd6SVg0WXpIRmNnMmJ2ODgtZ1Y1QUQ4d24xQ2IwZng0ZXVUc3dHMEhjTUpoNHJUWUptT2VZZHB6c2RqdHkxSw?oc=5\" target=\"_blank\">My thoughts as the CFP begins...",
-    "source_name": "Bill on the Buckeyes Substack",
-    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOUVyR1JycWxlOFh0VzlLaEcyaHFsaHdsTTdBcWZyMmxaOF9admxYSkhvQU9obW5kbTF6N1RtZ295Mzd6SVg0WXpIRmNnMmJ2ODgtZ1Y1QUQ4d24xQ2IwZng0ZXVUc3dHMEhjTUpoNHJUWUptT2VZZHB6c2RqdHkxSw?oc=5",
-    "reported_at": "2026-12-19T00:55:57+00:00",
-    "last_updated": "2026-12-20T19:02:17.593417+00:00"
+    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNlJMRWZXc0d2eHd0VG9kbDUwRVFzcmdjWFBDUFpZaE11T2drM0lvWEJZaHNaS3ZrRGRaREs0RVVuTHQ4YkdUeXBKRWpSVk9NalR5TlhvUW13c29yLWhYS1NUbDVJSFZUTGptYzdPOUd0ZVU1ZUFNTEFjN3NGczRfZ1U0bFc3QnVWWDlOdGdiVm1fZm9WSF9hQllUaTVhb3kyVEE2azBubWR...",
+    "source_name": "IslanderNews.com",
+    "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNlJMRWZXc0d2eHd0VG9kbDUwRVFzcmdjWFBDUFpZaE11T2drM0lvWEJZaHNaS3ZrRGRaREs0RVVuTHQ4YkdUeXBKRWpSVk9NalR5TlhvUW13c29yLWhYS1NUbDVJSFZUTGptYzdPOUd0ZVU1ZUFNTEFjN3NGczRfZ1U0bFc3QnVWWDlOdGdiVm1fZm9WSF9hQllUaTVhb3kyVEE2azBubWRlWXJWQ3c3OXc2ZGJnQl9NaG8xWThwWDdMejNvZVlRMWo3M1RVNWo0TFdJRmkxd3NSVTh0MFF4WUJ2NGNoZw?oc=5",
+    "reported_at": "2026-12-20T18:04:00+00:00",
+    "last_updated": "2026-12-20T23:03:29.900037+00:00"
   },
   {
     "injury_id": "injury_6a5f931df20c98ac",
@@ -88,7 +114,7 @@
     "source_name": "On3",
     "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSHpia0JvSk43ejkzcWxQUXFDWGVUX0UzZHdzc1F1bHFjajZDeW0yOXh5NjRXSy03aEdUdVI3bm5uSmZoQ1BMQ3hINWdpYS1JV25hZS0yLXlhVm5lVVg4TnBkTGE3bHZONXJIa0ZCVDVqS3RudFZLenF1NXFUM2t1SzQ2dWpxcWp5ZWNYUVJWX3huQmRoVS1xbEhlU2s0aklCanVZ?oc=5",
     "reported_at": "2026-12-20T12:00:36+00:00",
-    "last_updated": "2026-12-20T19:02:17.593433+00:00"
+    "last_updated": "2026-12-20T23:03:29.900054+00:00"
   },
   {
     "injury_id": "injury_67f3a796f74e16eb",
@@ -101,7 +127,7 @@
     "source_name": "MLive.com",
     "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRGttTFJLdkZaOEZLSDl3am5WekVfRjZlRmpQaTJPTUZ2VTFmV2VJUFUxSEoxdGI3NU9qN1d6RzFiY1hNeHdGUGlka3NJMnQwTzQ1blFEekdfdlEyY0xQb0RVU2FrWHhqUEJFTXZWbDRiRnlJaFNrMm1WWDJfX0xtMkktS1I0aF84WC0zVW9YZFJWTmZ4Q1BHUUcwejIzNmxEb2JjMEZieHpRTVBXdzlJa3lQMDhnVmp0bjVrb3N6MXZsbGvSAdcBQVVfeXFMUFJaUS1JUHhNWDNJRWEyelgySGludF9udE1CT3FzblFCYXg3dy1NZW9TMmg1bkQ3T2NVdmFKZHlUUjVSb29sRHN4eVJVNDBOVVB0d2VLN194ZWdCV1VwNHBRdGNta19tazU2U25lb2RQVGdpNlk4NTlCQnRLQ1JGT1dkTzREakpjTVU0aER0U1VUY0xHU19vLU9reXNoc3ZFa3VCZkota2VlbGZMNUhjQzVfLWJSTVh6WWo2MnVCNnRMalRIbUxSSFlfRVFxcDB3eFBJNVh2blE?oc=5",
     "reported_at": "2026-12-18T20:46:00+00:00",
-    "last_updated": "2026-12-20T19:02:17.593448+00:00"
+    "last_updated": "2026-12-20T23:03:29.900069+00:00"
   },
   {
     "injury_id": "injury_e213cb00e4fcd5bc",
@@ -114,7 +140,7 @@
     "source_name": "Austin American-Statesman",
     "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV1hobHU4bUhHYnlGMmQ0Ym8yTUt3TXhjc0FNTGs1dGJISEdHcXFZYlNmbEQ4NjRFX2dHZHRNcWVWNmt3S1UyVk8wUVFtNE8tZi10THY4UldIb3h0aDBNZVIzVVl2TktjcG5kMTI3dGx4TUJkRWlsYzJodmdOSGdTeVMzWV91MDQ4VU5pM21SZVB0dnJ0dGdvWUIwaW5vOEhwVzNIaElqOA?oc=5",
     "reported_at": "2026-12-17T22:48:31+00:00",
-    "last_updated": "2026-12-20T19:02:17.593464+00:00"
+    "last_updated": "2026-12-20T23:03:29.900084+00:00"
   },
   {
     "injury_id": "injury_0b67e63ace98d1e1",
@@ -127,7 +153,7 @@
     "source_name": "Hook'em Headlines",
     "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaXpEMFh6c0FsZ2IxSXRlUTE4WGtvOWhGb2JnZWEwUkJjNHo3UlZqNll5RndSZlFtaEpHZ3E3VlE4NGprN1pFSzFZZGpmSVZhd2hOZUhkcWFhVGV3bzM4c3BDd3U3Z1lzVy1SNThrMkNRNlFjLW9zekJNZ3BwZko4SjM0aXhvaV9VUG5UWWp0TWJ2OEVyNnd1eGNFVUVHa3J5VTd3WkdkeUZVbmRVS2NPS0Z6S0MtSVk?oc=5",
     "reported_at": "2026-12-19T19:57:15+00:00",
-    "last_updated": "2026-12-20T19:02:17.593479+00:00"
+    "last_updated": "2026-12-20T23:03:29.900099+00:00"
   },
   {
     "injury_id": "injury_d722bf80ed64dd23",
@@ -140,32 +166,19 @@
     "source_name": "247Sports",
     "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ1ZScjZyYU5NZzdTckd1dk5aZTlRR1oxZ3FzUlVkMVRMUUprdjhwMEdOWmRFdmxqalNxVnFLNVdIdzBZSkhLMVpPS3RGQ1VOWWZtbDhrbkxiaXJBZGdIUmNST3JibDBCcXpoNXB4THVvMDRNTTYyMUpRR19zaU94QjFlVjhBZ0dEQ1BSR0cyZHRNQXdwLXZWTGI3Wjh0NVB1TnJVblUtNFVoUmhycENRNmhmVWE4TlJsQjlvZ0xUS0xCZlYwRWtHbEE2SVhWYU00NENONGx1SHljOUE0QXdMYVNR?oc=5",
     "reported_at": "2026-12-19T19:17:22+00:00",
-    "last_updated": "2026-12-20T19:02:17.593493+00:00"
+    "last_updated": "2026-12-20T23:03:29.900114+00:00"
   },
   {
-    "injury_id": "injury_cc13e161916f333d",
+    "injury_id": "injury_283bb6c2a5767b45",
     "player_id": null,
     "player_name": "Unknown",
     "team": "Texas",
     "injury_status": "unknown",
     "body_part": null,
-    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQMlVJaTlfeEdoRmpWS2VqZ3g5X05HSU5PYlJLVzFacjdTVFZCeDF1UzlfZ2w5TEVHdXFpUFBWbzZGWGNlN2wwYXVmX3FrTjFPaGlTaU9ZNmRGVUp6OWxzeldKeWJ5NmRhRzBQaUZIYjVXV1VzMHdPbW9QMjVDR3k0SHlBOThaSzA3NUNBOEZ1eERIT2otWURtSnF4cnU?oc=5\" target=\"_...",
-    "source_name": "Yahoo Sports",
-    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMlVJaTlfeEdoRmpWS2VqZ3g5X05HSU5PYlJLVzFacjdTVFZCeDF1UzlfZ2w5TEVHdXFpUFBWbzZGWGNlN2wwYXVmX3FrTjFPaGlTaU9ZNmRGVUp6OWxzeldKeWJ5NmRhRzBQaUZIYjVXV1VzMHdPbW9QMjVDR3k0SHlBOThaSzA3NUNBOEZ1eERIT2otWURtSnF4cnU?oc=5",
-    "reported_at": "2026-12-20T04:59:00+00:00",
-    "last_updated": "2026-12-20T19:02:17.593508+00:00"
-  },
-  {
-    "injury_id": "injury_7a11635453afa8a1",
-    "player_id": null,
-    "player_name": "Unknown",
-    "team": "Texas",
-    "injury_status": "unknown",
-    "body_part": null,
-    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlJpQzllQUlfZjFkR3BMMVFvd1Z1d1QyRHYwRjFVOHhWUXRVTUctSVZRM2pXN2NKMWhsUUdwV0taQWFjMXAzVmM3ZXRPTHIzNGR6UzVZNnNRVE02WUZnbi1XSW1jZTdFQVg0S2puSWViQ3NZb1lUdU5oX2F0TzdfZmgyTG5XRzBJWmJfX2pLNmNZYjVWc044bURzTF83Y0JrZ3Q4ZDhRVW1...",
-    "source_name": "ESPN",
-    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSlJpQzllQUlfZjFkR3BMMVFvd1Z1d1QyRHYwRjFVOHhWUXRVTUctSVZRM2pXN2NKMWhsUUdwV0taQWFjMXAzVmM3ZXRPTHIzNGR6UzVZNnNRVE02WUZnbi1XSW1jZTdFQVg0S2puSWViQ3NZb1lUdU5oX2F0TzdfZmgyTG5XRzBJWmJfX2pLNmNZYjVWc044bURzTF83Y0JrZ3Q4ZDhRVW1MbjF1UVE?oc=5",
-    "reported_at": "2026-12-19T22:41:00+00:00",
-    "last_updated": "2026-12-20T19:02:17.593523+00:00"
+    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQa1ZFdnVSS2owcURzanUtQURxekZVWjZOZkdiVjkyQzl4R2tGRVFJVEllNTRjTTZBM3Z3aVRDRW5jNzdjak9ja1JITnVVcE1tcXM3bmFBRDhxVjE5eG1uUm4wV2wyUXo1UHFQU01fank0dHVLX3kwVnFxSWE2d0tvd3hNZURhX2gxdGpFYjAyXzdjeWN4ZHBOdnByVTJBMzJVRG5OWEd3?oc...",
+    "source_name": "Sports Illustrated",
+    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa1ZFdnVSS2owcURzanUtQURxekZVWjZOZkdiVjkyQzl4R2tGRVFJVEllNTRjTTZBM3Z3aVRDRW5jNzdjak9ja1JITnVVcE1tcXM3bmFBRDhxVjE5eG1uUm4wV2wyUXo1UHFQU01fank0dHVLX3kwVnFxSWE2d0tvd3hNZURhX2gxdGpFYjAyXzdjeWN4ZHBOdnByVTJBMzJVRG5OWEd3?oc=5",
+    "reported_at": "2026-12-15T20:43:01+00:00",
+    "last_updated": "2026-12-20T23:03:29.900129+00:00"
   }
 ]
