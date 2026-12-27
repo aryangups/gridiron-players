@@ -1,5 +1,18 @@
 [
   {
+    "injury_id": "injury_7b161db653a10b19",
+    "player_id": null,
+    "player_name": "Unknown",
+    "team": "Georgia",
+    "injury_status": "unknown",
+    "body_part": null,
+    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMzhibUtRTzE1SkNGTGZ5Qm5DTnNoY1c5Q1VJMEVwMG9JQmFCQ1BpeHJMZ1dpZzJwdkQxSm9Ub0d5SnBBMzRCZVJwTzVYcXZNdGpNXzBqR0Fxb0xrRloxZFh6RDduYzIxVzBJdjZiZ0laQ3Y3eUVNUW1vb19tVi1sZjhhM1Jja3FmRnJmNzFNTXlDR0lKd1U5cXFrb3kxMlR0NndmYlpvZ2V...",
+    "source_name": "UGA Wire",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMzhibUtRTzE1SkNGTGZ5Qm5DTnNoY1c5Q1VJMEVwMG9JQmFCQ1BpeHJMZ1dpZzJwdkQxSm9Ub0d5SnBBMzRCZVJwTzVYcXZNdGpNXzBqR0Fxb0xrRloxZFh6RDduYzIxVzBJdjZiZ0laQ3Y3eUVNUW1vb19tVi1sZjhhM1Jja3FmRnJmNzFNTXlDR0lKd1U5cXFrb3kxMlR0NndmYlpvZ2VyYjVZaHRWMlcxMXpobURmbjUzeV9UTGtHY3lwRG5TTDBHWHRMdW9seTV0WA?oc=5",
+    "reported_at": "2026-12-27T11:04:00+00:00",
+    "last_updated": "2026-12-27T19:25:39.012449+00:00"
+  },
+  {
     "injury_id": "injury_f3b8ad6e731e8fae",
     "player_id": null,
     "player_name": "Unknown",
@@ -10,7 +23,7 @@
     "source_name": "247Sports",
     "source_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNQ3pya2hnRzUwNHcweEljN3NOcm1uUlVYRWRuTWh4TmdjREFZeXMzcHotOXN6VjVvYU1HQXRMQ0tqdVc1RkttQXpuLTlOeWZReWJLNnNXU2IwODJCTGlHcWhrOWtIUVdfYk12ZnEtd0lPR3FadEhyR1JHcGNJT3l5V3NUNkc2VS1NTlJpbDNJX3c4TG9POXRhaHBqdU1fVnJ6Ums1QmFBNENsYkRKQ0hnWjJ4djBHVDZqS1NQSnR4M09uQ0l4TFRHdDJBUDBDS2VPX2VpMjF3Mlp5LWZuRkxGX2xnLVlXUUgyd0FFZnhLZlV5bzZOdmxGZ0E1S1o2VVJQR3p4ckFYZ2FhMVp6SjBiQUZpX2pXV191?oc=5",
     "reported_at": "2026-12-11T08:00:00+00:00",
-    "last_updated": "2026-12-27T11:35:58.937466+00:00"
+    "last_updated": "2026-12-27T19:25:39.012484+00:00"
   },
   {
     "injury_id": "injury_170f9e7c043536a2",
@@ -23,7 +36,20 @@
     "source_name": "Sports Illustrated",
     "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWlBVjNpZkRhaGh5MEs0R2pZQld4UmJsQi05R1hFQzQ2Q2pxNlR4Zms4U215QlFyN3puMFFRYkRCTXRsMGJUeDBpVk1jOEoybXJUQjBwelpmLUFVamVGUkptTGtwT2x2MktvdHc5cHZVa2lmU0VTVW1ocDNTN0JwcU5YSzk0YlVQeWJHUWpaekdsc3Rjd25OZkc3eXFhRi1oZnBNZHdvWmhTdw?oc=5",
     "reported_at": "2026-12-22T18:46:54+00:00",
-    "last_updated": "2026-12-27T11:35:58.937494+00:00"
+    "last_updated": "2026-12-27T19:25:39.012508+00:00"
+  },
+  {
+    "injury_id": "injury_25e0ad7c535e949f",
+    "player_id": null,
+    "player_name": "Unknown",
+    "team": "Texas",
+    "injury_status": "unknown",
+    "body_part": null,
+    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMipgJBVV95cUxQRzhoclpuRmRidEV3Qzd2WDl5d0pqT0FOVzAwVWFTMHdWOWpkQXMxNlp4VGNsbEJ3MWM2dTFGZmhrQWp6N3hjcmUzdGk4WThmVnVLcHZPR1VxX281dG5BRWE3QXVJWTVvV3lPQXFERFdCV0tWaWZPTXJzSXZGekZfR1g0WXR3WDhGcWlUSmpoNGc3U3BzT1ZjRUlxVHBEUndtTGlOLUgtUk1...",
+    "source_name": "SouthTexasNews.com",
+    "source_url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRzhoclpuRmRidEV3Qzd2WDl5d0pqT0FOVzAwVWFTMHdWOWpkQXMxNlp4VGNsbEJ3MWM2dTFGZmhrQWp6N3hjcmUzdGk4WThmVnVLcHZPR1VxX281dG5BRWE3QXVJWTVvV3lPQXFERFdCV0tWaWZPTXJzSXZGekZfR1g0WXR3WDhGcWlUSmpoNGc3U3BzT1ZjRUlxVHBEUndtTGlOLUgtUk1YUzNHaUN4VkZVVzBNandpTTFicWpWRlpNZHNnWDRLUlZVU1Jkb1RJT2lSWWJOZHpaOV8ybU9JODdjS2Nra3hlQVdQdnpjc3RHakdtQ1ViY1NubUlja2NyRkJGekgtTW5DZXdNTGxicnpMTHBnYnlGUFlhRUhqYkFSakVva3c?oc=5",
+    "reported_at": "2026-12-27T10:00:00+00:00",
+    "last_updated": "2026-12-27T19:25:39.012528+00:00"
   },
   {
     "injury_id": "injury_e213cb00e4fcd5bc",
@@ -35,7 +61,7 @@
     "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNV1hobHU4bUhHYnlGMmQ0Ym8yTUt3TXhjc0FNTGs1dGJISEdHcXFZYlNmbEQ4NjRFX2dHZHRNcWVWNmt3S1UyVk8wUVFtNE8tZi10THY4UldIb3h0aDBNZVIzVVl2TktjcG5kMTI3dGx4TUJkRWlsYzJodmdOSGdTeVMzWV91MDQ4VU5pM21SZVB0dnJ0dGdvWUIwaW5vOEhwVzNIaElqOA?...",
     "source_name": "Austin American-Statesman",
     "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV1hobHU4bUhHYnlGMmQ0Ym8yTUt3TXhjc0FNTGs1dGJISEdHcXFZYlNmbEQ4NjRFX2dHZHRNcWVWNmt3S1UyVk8wUVFtNE8tZi10THY4UldIb3h0aDBNZVIzVVl2TktjcG5kMTI3dGx4TUJkRWlsYzJodmdOSGdTeVMzWV91MDQ4VU5pM21SZVB0dnJ0dGdvWUIwaW5vOEhwVzNIaElqOA?oc=5",
-    "reported_at": "2026-12-17T22:48:31+00:00",
-    "last_updated": "2026-12-27T11:35:58.937513+00:00"
+    "reported_at": "2026-12-17T08:00:00+00:00",
+    "last_updated": "2026-12-27T19:25:39.012547+00:00"
   }
 ]
