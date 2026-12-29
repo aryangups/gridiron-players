@@ -1,5 +1,31 @@
 [
   {
+    "injury_id": "injury_61378b6e51e37add",
+    "player_id": null,
+    "player_name": "Unknown",
+    "team": "Alabama",
+    "injury_status": "unknown",
+    "body_part": null,
+    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQV3BRY1ozSVZlNWhLS0hpeWNueWpBWnI0aTRLeUxSRVdWOW5CTTVpYVdyaFFaY2Z4QVNpNlZsZmhHMFJTbmJ2ZnFocno2dlJocmJKcm12ZHhZU3pSY3ZEa1hmU09FUE9PTFRSRjRTTG1FVlkzSGVCalhDNFZJLVB0OUtXQW1fU0ZIT0ktekRfVjVTcmZaTE91LVVob241cjZxRkxBRWloQ09...",
+    "source_name": "247Sports",
+    "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV3BRY1ozSVZlNWhLS0hpeWNueWpBWnI0aTRLeUxSRVdWOW5CTTVpYVdyaFFaY2Z4QVNpNlZsZmhHMFJTbmJ2ZnFocno2dlJocmJKcm12ZHhZU3pSY3ZEa1hmU09FUE9PTFRSRjRTTG1FVlkzSGVCalhDNFZJLVB0OUtXQW1fU0ZIT0ktekRfVjVTcmZaTE91LVVob241cjZxRkxBRWloQ09vTjByVzJLOUczdUxxUGd2RHh4RHVpTFJxRjcz?oc=5",
+    "reported_at": "2026-12-24T16:02:02+00:00",
+    "last_updated": "2026-12-29T13:18:10.991043+00:00"
+  },
+  {
+    "injury_id": "injury_6e347aa4fa498cf5",
+    "player_id": null,
+    "player_name": "Unknown",
+    "team": "Georgia",
+    "injury_status": "unknown",
+    "body_part": null,
+    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxORzVsTUtfVThFUnE3OGx5eWZBMjhHMHZtbjQybU41anoyMnNSQVhkcm9uclNXMUJTUy1fQ2VyTURibmtkNUM4THBSZ3hsT1ZvbDBjWmFjMTlqQm5rd0gzYkF5NGstMUZhVkJQOTNEM1ZkYkQzVDBjV1BISmkteGFvenZ4UUQ2OURJbVlaR2k5elVtcVJxRWR0ck1hSTNmdHBlVWVsREpxZEF...",
+    "source_name": "Sports Illustrated",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORzVsTUtfVThFUnE3OGx5eWZBMjhHMHZtbjQybU41anoyMnNSQVhkcm9uclNXMUJTUy1fQ2VyTURibmtkNUM4THBSZ3hsT1ZvbDBjWmFjMTlqQm5rd0gzYkF5NGstMUZhVkJQOTNEM1ZkYkQzVDBjV1BISmkteGFvenZ4UUQ2OURJbVlaR2k5elVtcVJxRWR0ck1hSTNmdHBlVWVsREpxZEFFTmVraGp2eERlR0U1RGZQU2RYNFJaVTU?oc=5",
+    "reported_at": "2026-12-29T12:00:02+00:00",
+    "last_updated": "2026-12-29T13:18:10.991073+00:00"
+  },
+  {
     "injury_id": "injury_f3b8ad6e731e8fae",
     "player_id": null,
     "player_name": "Unknown",
@@ -10,19 +36,19 @@
     "source_name": "247Sports",
     "source_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNQ3pya2hnRzUwNHcweEljN3NOcm1uUlVYRWRuTWh4TmdjREFZeXMzcHotOXN6VjVvYU1HQXRMQ0tqdVc1RkttQXpuLTlOeWZReWJLNnNXU2IwODJCTGlHcWhrOWtIUVdfYk12ZnEtd0lPR3FadEhyR1JHcGNJT3l5V3NUNkc2VS1NTlJpbDNJX3c4TG9POXRhaHBqdU1fVnJ6Ums1QmFBNENsYkRKQ0hnWjJ4djBHVDZqS1NQSnR4M09uQ0l4TFRHdDJBUDBDS2VPX2VpMjF3Mlp5LWZuRkxGX2xnLVlXUUgyd0FFZnhLZlV5bzZOdmxGZ0E1S1o2VVJQR3p4ckFYZ2FhMVp6SjBiQUZpX2pXV191?oc=5",
     "reported_at": "2026-12-11T08:00:00+00:00",
-    "last_updated": "2026-12-29T00:04:12.004856+00:00"
+    "last_updated": "2026-12-29T13:18:10.991092+00:00"
   },
   {
-    "injury_id": "injury_60c8deab560c68bd",
+    "injury_id": "injury_cff0117d4e280f24",
     "player_id": null,
     "player_name": "Unknown",
     "team": "Ohio State",
     "injury_status": "unknown",
     "body_part": null,
-    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPVDluT1ZjVGNNdXRSeEdlSmJjMGhGak0xdlo0c0lDdEVMdTYzcEtDN2FBenZrOE56WFgxYml6RGVKTFZkWDQzTE1EaUp1a3l0aTBmZ1gzM2I4R0F0ZVllWjJmUW84Q0JEYTdHU1p0ZGNBX0FVR1hHR2p0UllNb0l6TG94S3d4VkR6RXJ0QVNBNnlhLV9KVHFJcGk1QQ?oc=5\" target=\"_b...",
-    "source_name": "Yahoo Sports",
-    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVDluT1ZjVGNNdXRSeEdlSmJjMGhGak0xdlo0c0lDdEVMdTYzcEtDN2FBenZrOE56WFgxYml6RGVKTFZkWDQzTE1EaUp1a3l0aTBmZ1gzM2I4R0F0ZVllWjJmUW84Q0JEYTdHU1p0ZGNBX0FVR1hHR2p0UllNb0l6TG94S3d4VkR6RXJ0QVNBNnlhLV9KVHFJcGk1QQ?oc=5",
-    "reported_at": "2026-12-28T18:46:41+00:00",
-    "last_updated": "2026-12-29T00:04:12.004881+00:00"
+    "report_text_summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxQV0w4Tlp0S3dKSjdBNzU4R0dNSFVNbTRsSDdtQXZKcnhWS2lPbDFCQlo1NnVGelQ0Y1lhMi1tRWdCaUs2UUdpMXRiNFROcS1VMDBQZjYxckVfRmFhM0NpdEpzMmljZWM0czc1MDhsUmxRSlNJd01YVE5DZ3U2NHZMejgtcUI1ejVrOUNna0dRbERhV1o4Q2FmTUR0OW56ZjRvVlcyYXFjS2R...",
+    "source_name": "247Sports",
+    "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQV0w4Tlp0S3dKSjdBNzU4R0dNSFVNbTRsSDdtQXZKcnhWS2lPbDFCQlo1NnVGelQ0Y1lhMi1tRWdCaUs2UUdpMXRiNFROcS1VMDBQZjYxckVfRmFhM0NpdEpzMmljZWM0czc1MDhsUmxRSlNJd01YVE5DZ3U2NHZMejgtcUI1ejVrOUNna0dRbERhV1o4Q2FmTUR0OW56ZjRvVlcyYXFjS2RlQzdIMFNDcDhqUHJYOHNBS2xVaTFsamltdHhhTFkzc2x5Ql9jN1JReGExaHlQMDBUMmFwdWlkYlhFM2hzNWRTVkJRWG43YTBVTmgteGljR014V0N4UEhrdElLUlNMSQ?oc=5",
+    "reported_at": "2026-12-29T03:34:22+00:00",
+    "last_updated": "2026-12-29T13:18:10.991109+00:00"
   }
 ]
